@@ -35,9 +35,9 @@ steps:
     source_register: {status: done, on: 2026-12-18, note: "R2 页表 988g6pbuo3/01 r001（176 页）、页面范围旁车；另 3 份源 PDF 存 source/orig/988g6pbuo3/01/"}
     cos_tier: {status: uploaded_check_failing, on: 2026-12-18, note: "cos-tier --upload 已传 176 张（7.0 MB，r001.cos.v1 账已记）；cos-check 抽 8 页摆位分 0.81–0.89 < 0.95 全部不过，看图 COS 图本身干净；疑国图彩色扫描纸纹／水印在固定 <200 墨迹阈值下干扰，未验证；ALIGN_MIN 不放宽，需 CV 判"}
   1d:                      # 整理本与页钉位
-    reference: {status: blocked, on: 2026-12-18, note: "手上只有识典 OCR 粗校文本：不分列，只有半叶页标记（174 页与原图 174 半叶一一对应，识典页 k ↔ 我们页 k+1，书衣为 1）；逐列整理本未找到，等定：只走 8-gram 对位／另找逐列本／自己做页级整理本"}
-    corpus_pins: {status: pending}
-    page_edges: {status: pending, coverage: null, note: "折口闸：`guji start page-edges`（只读）扫页首末列；有候选就先修（挪半叶头，不改字）再扫，0 候选或候选逐个看图判过才 done，并把 page-edges 报的覆盖率（0–1）写进 coverage；没有整理本或页钉位按整页记的书写 skipped 并说明"}
+    reference: {status: done, on: 2026-12-18, note: "识典 OCR 粗校文本做页级整理本（用户 12-18 定）：corpus/shidian_nalan_page.txt，一页一段、无列断、只能 8-gram 对位；册配置 references 标 form text、accuracy low、reference_profile text；生成脚本 tools/make_shidian_page_corpus.py"}
+    corpus_pins: {status: done, on: 2026-12-18, note: "corpus init 钉底库 b42 出 v1，册 yaml corpus: 1，verify clean；page_pins.jsonl 我们页 p（2..175）↔ 识典页 p-1，书衣与封底不钉；已 db push，behind 0"}
+    page_edges: {status: skipped, note: "整理本不分列、没有产物，折口闸无从比；先行册首跑出产物后用页级对位核页钉位，再看要不要补"}
   1e:                      # 版式与参数
     layout: {status: pending, file: layout_profile.yaml}
     page_kinds: {status: pending, note: "先跑 `guji start pagekinds-detect <册> --sheet <目录>` 自动探测卷首目录页、表页、校官职名短列页，看联系表确认后 --write；点名优先，书衣页 1 自己点名"}
