@@ -1,15 +1,15 @@
 # 納蘭詞（清光緒六年許增娛園刊榆園叢刻本）（988g6pbuo3）版式档案：这本书「长什么样」，只写事实不写开关。试跑叠图后再改。
 layout_profile:
-  script:                       # 刻本 | 写本 | 抄本 | 石印 …
-  image:                        # 一图一半叶 | 合扫对开 …
-  grid:                         # fixed（有界行格）| free
-  slots_per_col:                # 每列字数；变动写 null 并在下面说明
-  cols_per_page:
-  frame:                        # 四周單边 | 左右雙邊 …
-  banxin:
-  jiazhu:                       # 有无双行小注、占比
-  big_char_pages:               # 序文等大字页：页范围、列数、每列字数（按页行款要核列数与字数）
-  toc:
+  script: 刻本（清光緒六年許增娛園刊榆園叢刻本，宋体字）
+  image: 合扫对开（國圖彩色扫描，对开 87 张按书脊拆成半叶 174 页，加书衣页 1、封底页 176）
+  grid: fixed                    # 有界行：每半叶 12 列，列距约 72px（border_detect 实测，p10/p60/p100）
+  slots_per_col: 23              # 满列约 21–23 字，词牌、词题、「又」短列居多；以 1f 试跑实测为准
+  cols_per_page: 12
+  frame: 四周單边                # 版框粗线、列间细界行；册配置已写 cell_shrink.inner_frame_cut false
+  banxin: 黑口、单鱼尾，版心题「納蘭詞」，下有卷叶数
+  jiazhu: 少量（墓志铭世系、词注）；识典文本里小注 182 行、959 字
+  big_char_pages: 序跋页行款与正文相同（12 列），未见大字页；內封（页 2）、牌记（页 3）为单叶大字，按 cover 声明
+  toc: 无卷首目录页（页型探测只报 1 页弱目录特征，看图是补遗末页，不是目录）
   page_kinds: [cover, body]
-  reference:                    # 参校本来源、是否 OCR 稿
-  seg_set:
+  reference: 识典古籍 OCR 粗校文本，不分列，页级整理本（corpus/shidian_nalan_page.txt）
+  seg_set:                       # 待定：新版式家族，先看 1f 试跑切分

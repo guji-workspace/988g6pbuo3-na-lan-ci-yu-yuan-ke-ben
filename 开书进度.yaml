@@ -39,10 +39,10 @@ steps:
     corpus_pins: {status: done, on: 2026-12-18, note: "corpus init 钉底库 b42 出 v1，册 yaml corpus: 1，verify clean；page_pins.jsonl 我们页 p（2..175）↔ 识典页 p-1，书衣与封底不钉；已 db push，behind 0"}
     page_edges: {status: skipped, note: "整理本不分列、没有产物，折口闸无从比；先行册首跑出产物后用页级对位核页钉位，再看要不要补"}
   1e:                      # 版式与参数
-    layout: {status: pending, file: layout_profile.yaml}
-    page_kinds: {status: pending, note: "先跑 `guji start pagekinds-detect <册> --sheet <目录>` 自动探测卷首目录页、表页、校官职名短列页，看联系表确认后 --write；点名优先，书衣页 1 自己点名"}
-    row_layout: {status: pending, note: "按页行款：expected_cols_pages 与 chars_per_line_pages 都核，列数字数各抽页叠图看；边列宽（<中位数 80% 报）"}
-    checkup: {status: pending, note: "合格标准：cut_gate 无整页拒、按页碎格数无异常页；用户定目标人审率"}
+    layout: {status: done, file: layout_profile.yaml, note: "12 列×23 字，四周单边黑口单鱼尾，实测"}
+    page_kinds: {status: done, note: "cover [1,2,3,176]；body [7,13]（序末短页被判 label 强制正文）；pagekinds-detect 无新特殊页。原提示：先跑 `guji start pagekinds-detect <册> --sheet <目录>` 自动探测卷首目录页、表页、校官职名短列页，看联系表确认后 --write；点名优先，书衣页 1 自己点名"}
+    row_layout: {status: done, note: "全书均 12 列 23 字，无异形页；短页（5、35、115、159、165 列探不全）留 CV 看。原提示：按页行款：expected_cols_pages 与 chars_per_line_pages 都核，列数字数各抽页叠图看；边列宽（<中位数 80% 报）"}
+    checkup: {status: done, file: 经验/实验记录/体检单-2026-12-18.md, note: "cut_gate 放行 161/176；未放行 15 页（封面 4、空白半叶 6、列探不全 5）；目标人审率待用户定。原提示：合格标准：cut_gate 无整页拒、按页碎格数无异常页；用户定目标人审率"}
   1f:                      # 先行册试跑与冷启动
     borrow_run: {status: pending}
     glyph_review: {status: pending}
