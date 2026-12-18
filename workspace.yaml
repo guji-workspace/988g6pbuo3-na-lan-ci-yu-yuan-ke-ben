@@ -4,4 +4,4 @@ id: 988g6pbuo3
 # 字形库借用（新书字库为空时先猜同族；实测等 1c 首批人审后再做，见 wiki 借库写法）。
 glyph_lib:
   borrow:
-    - {from: 995ejelvk0, scope: human+auto}   # 全唐文：12-18 测三家（全唐文 7.4%、史記 2.1%、qkp 空）里最好但仍很差，本书首批人审后再复测
+    - {from: siku-zongmu, scope: human+auto}   # 殿本 四库总目（工作区名 siku-zongmu；不是书 id 96mid1ogzk）。12-18 dev 4 页放行 77.5%
