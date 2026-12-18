@@ -33,9 +33,9 @@ steps:
     commons_sha1: {status: done, on: 2026-12-18, note: "Actions 取 4 份并核 sha1 全过"}
     vol_split: {status: done, on: 2026-12-18, note: "单册 01；对开 87 张拆成 174 页，加书衣、封底共 176 页；核对图逐张看过，书脊红标都落在版心中线"}
     source_register: {status: done, on: 2026-12-18, note: "R2 页表 988g6pbuo3/01 r001（176 页）、页面范围旁车；另 3 份源 PDF 存 source/orig/988g6pbuo3/01/"}
-    cos_tier: {status: pending, note: "guji start source cos-tier；cos-check IoU≥0.9"}
+    cos_tier: {status: uploaded_check_failing, on: 2026-12-18, note: "cos-tier --upload 已传 176 张（7.0 MB，r001.cos.v1 账已记）；cos-check 抽 8 页摆位分 0.81–0.89 < 0.95 全部不过，看图 COS 图本身干净；疑国图彩色扫描纸纹／水印在固定 <200 墨迹阈值下干扰，未验证；ALIGN_MIN 不放宽，需 CV 判"}
   1d:                      # 整理本与页钉位
-    reference: {status: pending, note: "参校本是 OCR 稿要先清书眉、版心；别当快审预选"}
+    reference: {status: blocked, on: 2026-12-18, note: "手上只有识典 OCR 粗校文本：不分列，只有半叶页标记（174 页与原图 174 半叶一一对应，识典页 k ↔ 我们页 k+1，书衣为 1）；逐列整理本未找到，等定：只走 8-gram 对位／另找逐列本／自己做页级整理本"}
     corpus_pins: {status: pending}
     page_edges: {status: pending, coverage: null, note: "折口闸：`guji start page-edges`（只读）扫页首末列；有候选就先修（挪半叶头，不改字）再扫，0 候选或候选逐个看图判过才 done，并把 page-edges 报的覆盖率（0–1）写进 coverage；没有整理本或页钉位按整页记的书写 skipped 并说明"}
   1e:                      # 版式与参数
