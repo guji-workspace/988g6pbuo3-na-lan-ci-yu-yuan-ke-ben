@@ -1,0 +1,19 @@
+name: commons-imageinfo
+on:
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  info:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 tools/commons_search/imageinfo.py
+      - name: commit result
+        run: |
+          git config user.name "github-actions"
+          git config user.email "github-actions@users.noreply.github.com"
+          git add tools/commons_search/imageinfo.json
+          git commit -m "commons-imageinfo：候选文件元数据" || echo "nothing"
+          git pull --rebase origin main
+          git push origin HEAD:main
