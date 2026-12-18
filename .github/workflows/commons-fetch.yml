@@ -1,0 +1,16 @@
+name: commons-fetch
+on:
+  workflow_dispatch:
+jobs:
+  fetch:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 tools/commons_search/fetch4.py
+      - uses: actions/upload-artifact@v4
+        with:
+          name: commons-pdfs
+          path: out/
+          retention-days: 2
+          compression-level: 0
