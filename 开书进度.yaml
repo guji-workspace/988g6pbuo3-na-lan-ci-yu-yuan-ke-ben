@@ -10,11 +10,12 @@ source:
   root: commons            # commons | ia | 其他；云会话连 Commons 429 时见 guji-agent 的 1-新书启动/常见坑
   files: []
   pages: []
-  chosen_by:
-  chosen_on:
+  chosen_by: Sheldon-C
+  chosen_on: 2026-12-18
   note: ""
-reference: {source: "", file: "", line_is_column: null, reference_trust: null, accuracy: "", decided_by: null, on: null}
-approvals: {}            # 开书授权（范围只限本书），见 guji-agent skill guji-new-book 第 3 节
+reference: {source: "识典古籍 7439006827880120357 (参校本/识典/)", file: "参校本/识典/text/纳兰词_识典_全文.txt", line_is_column: null, reference_trust: null, accuracy: "", decided_by: null, on: null}
+approvals:                # 开书授权（范围只限本书），见 guji-agent skill guji-new-book 第 3 节
+  - {what: "G0 一揽子授权（新书自动推进契约）：code 出 k<N>、db push/sync/events route、产物包上传、COS 存储、book-index/book-text 提交、自己书仓 Actions 取原图、付费模型单次≤30美元", by: Sheldon-C, on: 2026-12-18, scope: standing}
 steps:
   1a:                      # 元数据
     book_index: {status: pending}
