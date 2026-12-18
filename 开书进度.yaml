@@ -44,6 +44,6 @@ steps:
     row_layout: {status: done, note: "全书均 12 列 23 字，无异形页；短页（5、35、115、159、165 列探不全）留 CV 看。原提示：按页行款：expected_cols_pages 与 chars_per_line_pages 都核，列数字数各抽页叠图看；边列宽（<中位数 80% 报）"}
     checkup: {status: done, file: 经验/实验记录/体检单-2026-12-18.md, note: "cut_gate 放行 161/176；未放行 15 页（封面 4、空白半叶 6、列探不全 5）；目标人审率待用户定。原提示：合格标准：cut_gate 无整页拒、按页碎格数无异常页；用户定目标人审率"}
   1f:                      # 先行册试跑与冷启动
-    borrow_run: {status: pending}
+    borrow_run: {status: partial, note: "借全唐文 995ejelvk0（human+auto，4.1 万例）；dev 4 页（3,10,60,100）试跑到 char_decide：封面 0 格，正文放行 18/242=7.4%；align_ref 页钉位后对不上（候选字对不上参校本）；借库首位字基本不对，疑字体不同族。需人审起步或换借库，见 经验/开书经验.md"}
     glyph_review: {status: pending}
     book_text_entry: {status: pending, note: "首次出包前建 book-text 条目骨架，再 u_migrate、uid init；首发前 GUJI_AUTO_ONLINE_LISTS=0"}

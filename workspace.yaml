@@ -2,6 +2,6 @@
 id: 988g6pbuo3
 
 # 字形库借用（新书字库为空时先猜同族；实测等 1c 首批人审后再做，见 wiki 借库写法）。
-# glyph_lib:
-#   borrow:
-#     - {from: <借库书 id>, scope: human+auto}
+glyph_lib:
+  borrow:
+    - {from: 995ejelvk0, scope: human+auto}   # 全唐文（清殿本宋体，同朝代；12-18 凭史記实测同族首位对 80% 暂选，本书首批人审后再复测）
