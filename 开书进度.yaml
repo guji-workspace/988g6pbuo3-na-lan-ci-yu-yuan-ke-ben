@@ -46,5 +46,5 @@ steps:
   1f:                      # 先行册试跑与冷启动
     borrow_run: {status: done, on: 2026-12-19, note: "借殿本 siku-zongmu（human+auto）；整册放行 75.4%→82.5%→85.7%→90.75%（对位放宽）→94.65%（等长空档补配 tools/align_gap_patch.py）→95.2%（格数＝识典字数的页放开页边）→带自有库+glyph_pin 1 重跑 96.27%（27624/28694，正文页 96.25%）；用补丁跑必须 --jobs 1 --no-isolate-steps"}
     glyph_review: {status: done, on: 2026-12-19, note: "人审两批 733 格入库；冷启动三批 AI 盲读闸入库 6071 例（H-cold-01-1219a/b/c，盲读 210+60 格确认错 ≤1 格）；前 100 常用字 84 个≥15 例、94 个≥10 例；人/八、住/佳、日/曰 等混用/形近对不入；selfcheck 过、db push --with-glyph、snapshot pin 1、upload、pin-verify 过，册 yaml glyph_pin: 1"}
-    exit_check: {status: partial, on: 2026-12-19, note: "放行 96.27%、正文 96.25%、常用字刻例过线；切分：8 页缺列／并列（5、23、77、88、93、102、137、159，合计约 400 格），未做 AI 盲标 col_exact，用页内格数＝识典字数作代理（107/165 页完全相等、142 页差≤1）；等用户在 G1 卡上定"}
+    exit_check: {status: partial, on: 2026-12-19, note: "放行 96.27%、正文 96.25%、常用字刻例过线；切分：8 页缺列／并列（5、23、77、88、93、102、137、159，合计约 400 格），未做 AI 盲标 col_exact，用页内格数＝识典字数作代理（107/165 页完全相等、142 页差≤1）；用户 12-19 在 G1 卡上点头放行（缺列页进 2b 修），第一步出口通过"}
     book_text_entry: {status: pending, note: "首次出包前建 book-text 条目骨架，再 u_migrate、uid init；首发前 GUJI_AUTO_ONLINE_LISTS=0"}
