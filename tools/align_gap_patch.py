@@ -41,6 +41,10 @@ def _label_page(page, slots, *a, **k):
     """补配后的标签 ∪ 原 difflib 的标签；同一格两边不同时取补配（假 equal 被整段位置对应纠正，如 用→成、芉→菩）。"""
     _cur["p"] = int(page)
     new, ok = _orig_label(page, slots, *a, **k)
+    # 页边段：本页格数＝识典该页字数（整页没有多格少格）时，页首尾空档的位置对应与中间一样可信，免去库证据佐证
+    if PAGE_LEN.get(int(page)) == len(slots):
+        import dataclasses
+        new = [dataclasses.replace(l, edge=False) if getattr(l, "edge", False) else l for l in new]
     AL.align_ops = _orig_ops
     try:
         old, ok2 = _orig_label(page, slots, *a, **k)
