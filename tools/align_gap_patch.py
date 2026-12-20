@@ -95,6 +95,18 @@ def _align_ops(slots, corpus, idx, window_pad=AL.WINDOW_PAD, offset=None):
     return norm, window, _merge(ops, len(norm), nref)
 
 AL.label_page, AL.align_ops = _label_page, _align_ops
+
+# ── 列端框渣闸只剥「薄片」（2026-12-20）：CV 的 strip_frame_debris 对列首尾各 2 格，把格界 0.18 格高带内、与字身（最大连通体）
+# 有缝、墨量 ≤120px 的碎块一律当框渣抹白。本册没有内框细线（inner_frame_cut:false），倒数第二格、第二格里
+# 「誌」的口与心、「灬」「心」的点这类与字身分离的部件被抹，只剩笔画边缘的灰痕。这里把它改成 thin_only（只剥高 < 0.10 格高的薄片，
+# 真框渣是薄的；字的点画高 0.17–0.20）。要关：环境变量 GUJI_DEBRIS_ORIG=1。
+import os as _os
+if _os.environ.get("GUJI_DEBRIS_ORIG") != "1":
+    import open_guji_cv.clustering.extractor as _EX
+    _orig_debris = _EX.strip_frame_debris
+    def _debris_thin(patch, cell_top, cell_bot, cell_h, line_bot=None, line_top=None, thin_only=False):
+        return _orig_debris(patch, cell_top, cell_bot, cell_h, line_bot=line_bot, line_top=line_top, thin_only=True)
+    _EX.strip_frame_debris = _debris_thin
 from open_guji_cv.cli_v2 import main
 sys.argv = ["guji"] + sys.argv[1:]
 main()
