@@ -1,0 +1,1121 @@
+{
+ "summary": {
+  "columns": 100,
+  "scored": 97,
+  "agree": 75,
+  "cut_diff": 0,
+  "count_diff": 7,
+  "seg_diff": 15,
+  "unsure": 0,
+  "skip": 3,
+  "agree_rate": 0.773,
+  "count_agree_rate": 0.773
+ },
+ "rows": [
+  {
+   "key": "4:2",
+   "n_ai": 23,
+   "n_ref": 23,
+   "pitch": 47.8,
+   "max_inner_dev": 0.113,
+   "max_outer_dev": 0.218,
+   "verdict": "agree"
+  },
+  {
+   "key": "6:6",
+   "n_ai": 23,
+   "n_ref": 23,
+   "pitch": 47.3,
+   "max_inner_dev": 0.146,
+   "max_outer_dev": 0.185,
+   "verdict": "agree"
+  },
+  {
+   "key": "21:2",
+   "n_ai": 23,
+   "n_ref": 23,
+   "pitch": 47.9,
+   "max_inner_dev": 0.254,
+   "max_outer_dev": 0.075,
+   "verdict": "agree"
+  },
+  {
+   "key": "22:11",
+   "n_ai": 23,
+   "n_ref": 23,
+   "pitch": 48.4,
+   "max_inner_dev": 0.149,
+   "max_outer_dev": 0.264,
+   "verdict": "agree"
+  },
+  {
+   "key": "23:1",
+   "n_ai": 23,
+   "n_ref": 23,
+   "pitch": 48.2,
+   "max_inner_dev": 0.082,
+   "max_outer_dev": 0.135,
+   "verdict": "agree"
+  },
+  {
+   "key": "42:8",
+   "n_ai": 3,
+   "n_ref": 3,
+   "pitch": 47.0,
+   "max_inner_dev": 0.053,
+   "max_outer_dev": 0.078,
+   "verdict": "agree"
+  },
+  {
+   "key": "43:2",
+   "n_ai": 1,
+   "n_ref": 1,
+   "pitch": 48.0,
+   "max_inner_dev": 0.0,
+   "max_outer_dev": 0.101,
+   "verdict": "agree"
+  },
+  {
+   "key": "45:6",
+   "n_ai": 22,
+   "n_ref": 22,
+   "pitch": 48.1,
+   "max_inner_dev": 0.196,
+   "max_outer_dev": 0.096,
+   "verdict": "agree"
+  },
+  {
+   "key": "47:1",
+   "n_ai": 1,
+   "n_ref": 1,
+   "pitch": 53.9,
+   "max_inner_dev": 0.0,
+   "max_outer_dev": 0.075,
+   "verdict": "agree"
+  },
+  {
+   "key": "47:7",
+   "n_ai": 19,
+   "n_ref": 19,
+   "pitch": 47.1,
+   "max_inner_dev": 0.118,
+   "max_outer_dev": 0.333,
+   "verdict": "agree"
+  },
+  {
+   "key": "48:10",
+   "n_ai": 22,
+   "n_ref": 22,
+   "pitch": 47.4,
+   "max_inner_dev": 0.304,
+   "max_outer_dev": 0.174,
+   "verdict": "agree"
+  },
+  {
+   "key": "56:12",
+   "n_ai": 21,
+   "n_ref": 20,
+   "pitch": 49.7,
+   "verdict": "count_diff"
+  },
+  {
+   "key": "59:6",
+   "n_ai": 6,
+   "n_ref": 6,
+   "pitch": 48.5,
+   "max_inner_dev": 0.13,
+   "max_outer_dev": 0.179,
+   "verdict": "agree"
+  },
+  {
+   "key": "60:2",
+   "n_ai": 23,
+   "n_ref": 23,
+   "pitch": 48.0,
+   "max_inner_dev": 0.073,
+   "max_outer_dev": 0.164,
+   "verdict": "agree"
+  },
+  {
+   "key": "62:11",
+   "n_ai": 5,
+   "n_ref": 5,
+   "pitch": 50.9,
+   "max_inner_dev": 0.06,
+   "max_outer_dev": 0.098,
+   "verdict": "agree"
+  },
+  {
+   "key": "69:4",
+   "n_ai": 22,
+   "n_ref": 22,
+   "pitch": 47.8,
+   "max_inner_dev": 0.183,
+   "max_outer_dev": 0.345,
+   "verdict": "agree"
+  },
+  {
+   "key": "76:3",
+   "n_ai": 1,
+   "n_ref": 1,
+   "pitch": 60.6,
+   "max_inner_dev": 0.0,
+   "max_outer_dev": 0.163,
+   "verdict": "agree"
+  },
+  {
+   "key": "76:12",
+   "n_ai": 3,
+   "n_ref": 3,
+   "pitch": 47.0,
+   "max_inner_dev": 0.019,
+   "max_outer_dev": 0.108,
+   "verdict": "agree"
+  },
+  {
+   "key": "85:8",
+   "n_ai": 4,
+   "n_ref": 4,
+   "pitch": 49.9,
+   "max_inner_dev": 0.057,
+   "max_outer_dev": 0.041,
+   "verdict": "agree"
+  },
+  {
+   "key": "85:11",
+   "n_ai": 7,
+   "n_ref": 7,
+   "pitch": 49.7,
+   "max_inner_dev": 0.084,
+   "max_outer_dev": 0.082,
+   "verdict": "agree"
+  },
+  {
+   "key": "88:2",
+   "n_ai": 22,
+   "n_ref": 22,
+   "pitch": 48.1,
+   "max_inner_dev": 0.363,
+   "max_outer_dev": 0.13,
+   "verdict": "agree"
+  },
+  {
+   "key": "90:5",
+   "n_ai": 1,
+   "n_ref": 1,
+   "pitch": 52.0,
+   "max_inner_dev": 0.0,
+   "max_outer_dev": 0.02,
+   "verdict": "agree"
+  },
+  {
+   "key": "93:11",
+   "verdict": "skip",
+   "why": "列首(y约545-590)与列尾(y约1595-1625)有小字双行（右三/左通；右一/左作），非纯单字列，应为jiazhu层"
+  },
+  {
+   "key": "96:5",
+   "n_ai": 2,
+   "n_ref": 2,
+   "pitch": 53.8,
+   "max_inner_dev": 0.06,
+   "max_outer_dev": 0.097,
+   "verdict": "agree"
+  },
+  {
+   "key": "97:5",
+   "n_ai": 22,
+   "n_ref": 22,
+   "pitch": 47.6,
+   "max_inner_dev": 0.303,
+   "max_outer_dev": 0.144,
+   "verdict": "agree"
+  },
+  {
+   "key": "123:1",
+   "n_ai": 23,
+   "n_ref": 23,
+   "pitch": 48.0,
+   "max_inner_dev": 0.109,
+   "max_outer_dev": 0.128,
+   "verdict": "agree"
+  },
+  {
+   "key": "123:9",
+   "n_ai": 23,
+   "n_ref": 23,
+   "pitch": 48.2,
+   "max_inner_dev": 0.074,
+   "max_outer_dev": 0.162,
+   "verdict": "agree"
+  },
+  {
+   "key": "124:1",
+   "n_ai": 1,
+   "n_ref": 1,
+   "pitch": 63.8,
+   "max_inner_dev": 0.0,
+   "max_outer_dev": 0.26,
+   "verdict": "agree"
+  },
+  {
+   "key": "127:4",
+   "n_ai": 9,
+   "n_ref": 9,
+   "pitch": 47.7,
+   "max_inner_dev": 0.149,
+   "max_outer_dev": 0.037,
+   "verdict": "agree"
+  },
+  {
+   "key": "131:2",
+   "n_ai": 23,
+   "n_ref": 23,
+   "pitch": 48.9,
+   "max_inner_dev": 0.085,
+   "max_outer_dev": 0.063,
+   "verdict": "agree"
+  },
+  {
+   "key": "132:11",
+   "n_ai": 23,
+   "n_ref": 23,
+   "pitch": 47.8,
+   "max_inner_dev": 0.072,
+   "max_outer_dev": 0.108,
+   "verdict": "agree"
+  },
+  {
+   "key": "146:2",
+   "n_ai": 23,
+   "n_ref": 23,
+   "pitch": 47.2,
+   "max_inner_dev": 0.208,
+   "max_outer_dev": 0.157,
+   "verdict": "agree"
+  },
+  {
+   "key": "146:10",
+   "n_ai": 23,
+   "n_ref": 23,
+   "pitch": 47.2,
+   "max_inner_dev": 0.126,
+   "max_outer_dev": 0.007,
+   "verdict": "agree"
+  },
+  {
+   "key": "156:2",
+   "n_ai": 21,
+   "n_ref": 21,
+   "pitch": 47.6,
+   "max_inner_dev": 0.365,
+   "max_outer_dev": 0.575,
+   "verdict": "agree"
+  },
+  {
+   "key": "158:1",
+   "n_ai": 23,
+   "n_ref": 23,
+   "pitch": 46.8,
+   "max_inner_dev": 0.202,
+   "max_outer_dev": 0.173,
+   "verdict": "agree"
+  },
+  {
+   "key": "158:7",
+   "n_ai": 1,
+   "n_ref": 1,
+   "pitch": 45.9,
+   "max_inner_dev": 0.0,
+   "max_outer_dev": 0.012,
+   "verdict": "agree"
+  },
+  {
+   "key": "158:9",
+   "n_ai": 23,
+   "n_ref": 23,
+   "pitch": 46.8,
+   "max_inner_dev": 0.168,
+   "max_outer_dev": 0.086,
+   "verdict": "agree"
+  },
+  {
+   "key": "159:1",
+   "n_ai": 5,
+   "n_ref": 5,
+   "pitch": 47.0,
+   "max_inner_dev": 0.054,
+   "max_outer_dev": 0.01,
+   "verdict": "agree"
+  },
+  {
+   "key": "162:9",
+   "n_ai": 11,
+   "n_ref": 11,
+   "pitch": 48.0,
+   "max_inner_dev": 0.167,
+   "max_outer_dev": 0.103,
+   "verdict": "agree"
+  },
+  {
+   "key": "163:3",
+   "n_ai": 5,
+   "n_ref": 5,
+   "pitch": 48.9,
+   "max_inner_dev": 0.154,
+   "max_outer_dev": 0.173,
+   "verdict": "agree"
+  },
+  {
+   "key": "9:11",
+   "n_seg_ai": 1,
+   "n_seg_ref": 8,
+   "verdict": "seg_diff",
+   "seg_ai": [
+    "char"
+   ],
+   "seg_ref": [
+    "jiazhu",
+    "char",
+    "jiazhu",
+    "char",
+    "jiazhu",
+    "char",
+    "jiazhu",
+    "char"
+   ]
+  },
+  {
+   "key": "24:2",
+   "n_seg_ai": 2,
+   "n_seg_ref": 3,
+   "verdict": "seg_diff",
+   "seg_ai": [
+    "char",
+    "char"
+   ],
+   "seg_ref": [
+    "jiazhu",
+    "char",
+    "jiazhu"
+   ]
+  },
+  {
+   "key": "34:6",
+   "n_seg_ai": 1,
+   "n_seg_ref": 1,
+   "verdict": "seg_diff",
+   "seg_ai": [
+    "char"
+   ],
+   "seg_ref": [
+    "jiazhu"
+   ]
+  },
+  {
+   "key": "36:3",
+   "n_seg_ai": 2,
+   "n_seg_ref": 11,
+   "verdict": "seg_diff",
+   "seg_ai": [
+    "char",
+    "jiazhu"
+   ],
+   "seg_ref": [
+    "char",
+    "solo",
+    "char",
+    "solo",
+    "char",
+    "jiazhu",
+    "char",
+    "solo",
+    "char",
+    "jiazhu",
+    "char"
+   ]
+  },
+  {
+   "key": "38:11",
+   "n_seg_ai": 3,
+   "n_seg_ref": 3,
+   "verdict": "agree",
+   "diff": []
+  },
+  {
+   "key": "42:6",
+   "n_seg_ai": 6,
+   "n_seg_ref": 6,
+   "verdict": "agree",
+   "diff": []
+  },
+  {
+   "key": "42:7",
+   "n_seg_ai": 5,
+   "n_seg_ref": 5,
+   "verdict": "count_diff",
+   "diff": [
+    {
+     "seg": 2,
+     "type": "char",
+     "row": "",
+     "verdict": "count_diff",
+     "n_ai": 14,
+     "n_ref": 15,
+     "max_inner_dev": null
+    },
+    {
+     "seg": 3,
+     "type": "jiazhu",
+     "row": "a",
+     "verdict": "count_diff",
+     "n_ai": 2,
+     "n_ref": 1,
+     "max_inner_dev": null
+    },
+    {
+     "seg": 3,
+     "type": "jiazhu",
+     "row": "b",
+     "verdict": "count_diff",
+     "n_ai": 1,
+     "n_ref": 0,
+     "max_inner_dev": null
+    }
+   ]
+  },
+  {
+   "key": "42:12",
+   "n_seg_ai": 2,
+   "n_seg_ref": 2,
+   "verdict": "agree",
+   "diff": []
+  },
+  {
+   "key": "47:9",
+   "n_seg_ai": 3,
+   "n_seg_ref": 3,
+   "verdict": "agree",
+   "diff": []
+  },
+  {
+   "key": "47:10",
+   "n_seg_ai": 3,
+   "n_seg_ref": 3,
+   "verdict": "agree",
+   "diff": []
+  },
+  {
+   "key": "52:9",
+   "n_seg_ai": 3,
+   "n_seg_ref": 3,
+   "verdict": "agree",
+   "diff": []
+  },
+  {
+   "key": "53:6",
+   "n_seg_ai": 5,
+   "n_seg_ref": 5,
+   "verdict": "agree",
+   "diff": []
+  },
+  {
+   "key": "53:10",
+   "n_seg_ai": 4,
+   "n_seg_ref": 3,
+   "verdict": "seg_diff",
+   "seg_ai": [
+    "char",
+    "char",
+    "jiazhu",
+    "char"
+   ],
+   "seg_ref": [
+    "char",
+    "jiazhu",
+    "char"
+   ]
+  },
+  {
+   "key": "54:2",
+   "n_seg_ai": 3,
+   "n_seg_ref": 3,
+   "verdict": "agree",
+   "diff": []
+  },
+  {
+   "key": "54:4",
+   "n_seg_ai": 3,
+   "n_seg_ref": 3,
+   "verdict": "agree",
+   "diff": []
+  },
+  {
+   "key": "56:2",
+   "n_seg_ai": 1,
+   "n_seg_ref": 1,
+   "verdict": "agree",
+   "diff": []
+  },
+  {
+   "key": "57:2",
+   "n_seg_ai": 4,
+   "n_seg_ref": 4,
+   "verdict": "agree",
+   "diff": []
+  },
+  {
+   "key": "58:8",
+   "n_seg_ai": 3,
+   "n_seg_ref": 3,
+   "verdict": "agree",
+   "diff": []
+  },
+  {
+   "key": "64:11",
+   "n_seg_ai": 2,
+   "n_seg_ref": 2,
+   "verdict": "agree",
+   "diff": []
+  },
+  {
+   "key": "66:11",
+   "n_seg_ai": 3,
+   "n_seg_ref": 3,
+   "verdict": "agree",
+   "diff": []
+  },
+  {
+   "key": "66:12",
+   "n_seg_ai": 3,
+   "n_seg_ref": 3,
+   "verdict": "agree",
+   "diff": []
+  },
+  {
+   "key": "75:4",
+   "n_seg_ai": 3,
+   "n_seg_ref": 3,
+   "verdict": "agree",
+   "diff": []
+  },
+  {
+   "key": "77:1",
+   "n_seg_ai": 3,
+   "n_seg_ref": 3,
+   "verdict": "agree",
+   "diff": []
+  },
+  {
+   "key": "77:10",
+   "n_seg_ai": 8,
+   "n_seg_ref": 7,
+   "verdict": "seg_diff",
+   "seg_ai": [
+    "char",
+    "jiazhu",
+    "char",
+    "jiazhu",
+    "char",
+    "jiazhu",
+    "char",
+    "char"
+   ],
+   "seg_ref": [
+    "char",
+    "jiazhu",
+    "char",
+    "jiazhu",
+    "char",
+    "jiazhu",
+    "char"
+   ]
+  },
+  {
+   "key": "81:8",
+   "n_seg_ai": 1,
+   "n_seg_ref": 1,
+   "verdict": "agree",
+   "diff": []
+  },
+  {
+   "key": "82:3",
+   "n_seg_ai": 4,
+   "n_seg_ref": 3,
+   "verdict": "seg_diff",
+   "seg_ai": [
+    "char",
+    "jiazhu",
+    "char",
+    "char"
+   ],
+   "seg_ref": [
+    "char",
+    "jiazhu",
+    "char"
+   ]
+  },
+  {
+   "key": "82:12",
+   "n_seg_ai": 3,
+   "n_seg_ref": 3,
+   "verdict": "agree",
+   "diff": []
+  },
+  {
+   "key": "84:7",
+   "n_seg_ai": 1,
+   "n_seg_ref": 1,
+   "verdict": "agree",
+   "diff": []
+  },
+  {
+   "key": "87:7",
+   "n_seg_ai": 1,
+   "n_seg_ref": 1,
+   "verdict": "agree",
+   "diff": []
+  },
+  {
+   "key": "91:5",
+   "n_seg_ai": 4,
+   "n_seg_ref": 4,
+   "verdict": "agree",
+   "diff": []
+  },
+  {
+   "key": "93:3",
+   "verdict": "skip",
+   "why": "参照列不是纯正文单字列或缺失"
+  },
+  {
+   "key": "93:10",
+   "n_seg_ai": 2,
+   "n_seg_ref": 2,
+   "verdict": "count_diff",
+   "diff": [
+    {
+     "seg": 0,
+     "type": "char",
+     "row": "",
+     "verdict": "cut_diff",
+     "n_ai": 20,
+     "n_ref": 20,
+     "max_inner_dev": 1.04
+    },
+    {
+     "seg": 1,
+     "type": "jiazhu",
+     "row": "a",
+     "verdict": "count_diff",
+     "n_ai": 3,
+     "n_ref": 2,
+     "max_inner_dev": null
+    },
+    {
+     "seg": 1,
+     "type": "jiazhu",
+     "row": "b",
+     "verdict": "count_diff",
+     "n_ai": 3,
+     "n_ref": 2,
+     "max_inner_dev": null
+    }
+   ]
+  },
+  {
+   "key": "93:12",
+   "n_seg_ai": 2,
+   "n_seg_ref": 2,
+   "verdict": "agree",
+   "diff": []
+  },
+  {
+   "key": "96:4",
+   "n_seg_ai": 8,
+   "n_seg_ref": 8,
+   "verdict": "count_diff",
+   "diff": [
+    {
+     "seg": 3,
+     "type": "char",
+     "row": "",
+     "verdict": "count_diff",
+     "n_ai": 4,
+     "n_ref": 5,
+     "max_inner_dev": null
+    },
+    {
+     "seg": 4,
+     "type": "jiazhu",
+     "row": "a",
+     "verdict": "count_diff",
+     "n_ai": 2,
+     "n_ref": 1,
+     "max_inner_dev": null
+    },
+    {
+     "seg": 4,
+     "type": "jiazhu",
+     "row": "b",
+     "verdict": "count_diff",
+     "n_ai": 1,
+     "n_ref": 0,
+     "max_inner_dev": null
+    }
+   ]
+  },
+  {
+   "key": "97:2",
+   "n_seg_ai": 2,
+   "n_seg_ref": 2,
+   "verdict": "agree",
+   "diff": []
+  },
+  {
+   "key": "98:7",
+   "n_seg_ai": 3,
+   "n_seg_ref": 3,
+   "verdict": "agree",
+   "diff": []
+  },
+  {
+   "key": "102:8",
+   "n_seg_ai": 8,
+   "n_seg_ref": 7,
+   "verdict": "seg_diff",
+   "seg_ai": [
+    "char",
+    "jiazhu",
+    "char",
+    "jiazhu",
+    "char",
+    "jiazhu",
+    "char",
+    "char"
+   ],
+   "seg_ref": [
+    "char",
+    "jiazhu",
+    "char",
+    "jiazhu",
+    "char",
+    "jiazhu",
+    "char"
+   ]
+  },
+  {
+   "key": "102:10",
+   "n_seg_ai": 3,
+   "n_seg_ref": 3,
+   "verdict": "count_diff",
+   "diff": [
+    {
+     "seg": 0,
+     "type": "char",
+     "row": "",
+     "verdict": "count_diff",
+     "n_ai": 6,
+     "n_ref": 7,
+     "max_inner_dev": null
+    },
+    {
+     "seg": 1,
+     "type": "jiazhu",
+     "row": "a",
+     "verdict": "count_diff",
+     "n_ai": 2,
+     "n_ref": 1,
+     "max_inner_dev": null
+    },
+    {
+     "seg": 1,
+     "type": "jiazhu",
+     "row": "b",
+     "verdict": "count_diff",
+     "n_ai": 1,
+     "n_ref": 0,
+     "max_inner_dev": null
+    }
+   ]
+  },
+  {
+   "key": "109:7",
+   "n_seg_ai": 4,
+   "n_seg_ref": 3,
+   "verdict": "seg_diff",
+   "seg_ai": [
+    "char",
+    "char",
+    "jiazhu",
+    "char"
+   ],
+   "seg_ref": [
+    "char",
+    "jiazhu",
+    "char"
+   ]
+  },
+  {
+   "key": "111:12",
+   "n_seg_ai": 3,
+   "n_seg_ref": 3,
+   "verdict": "agree",
+   "diff": []
+  },
+  {
+   "key": "116:6",
+   "n_seg_ai": 3,
+   "n_seg_ref": 3,
+   "verdict": "count_diff",
+   "diff": [
+    {
+     "seg": 0,
+     "type": "char",
+     "row": "",
+     "verdict": "count_diff",
+     "n_ai": 12,
+     "n_ref": 13,
+     "max_inner_dev": null
+    },
+    {
+     "seg": 1,
+     "type": "jiazhu",
+     "row": "a",
+     "verdict": "count_diff",
+     "n_ai": 2,
+     "n_ref": 1,
+     "max_inner_dev": null
+    },
+    {
+     "seg": 1,
+     "type": "jiazhu",
+     "row": "b",
+     "verdict": "count_diff",
+     "n_ai": 1,
+     "n_ref": 0,
+     "max_inner_dev": null
+    }
+   ]
+  },
+  {
+   "key": "116:8",
+   "n_seg_ai": 1,
+   "n_seg_ref": 1,
+   "verdict": "agree",
+   "diff": []
+  },
+  {
+   "key": "124:4",
+   "n_seg_ai": 3,
+   "n_seg_ref": 3,
+   "verdict": "agree",
+   "diff": []
+  },
+  {
+   "key": "126:6",
+   "n_seg_ai": 3,
+   "n_seg_ref": 3,
+   "verdict": "agree",
+   "diff": []
+  },
+  {
+   "key": "127:10",
+   "n_seg_ai": 3,
+   "n_seg_ref": 3,
+   "verdict": "agree",
+   "diff": []
+  },
+  {
+   "key": "129:3",
+   "n_seg_ai": 1,
+   "n_seg_ref": 1,
+   "verdict": "agree",
+   "diff": []
+  },
+  {
+   "key": "130:2",
+   "n_seg_ai": 4,
+   "n_seg_ref": 3,
+   "verdict": "seg_diff",
+   "seg_ai": [
+    "char",
+    "char",
+    "jiazhu",
+    "char"
+   ],
+   "seg_ref": [
+    "char",
+    "jiazhu",
+    "char"
+   ]
+  },
+  {
+   "key": "133:1",
+   "n_seg_ai": 4,
+   "n_seg_ref": 3,
+   "verdict": "seg_diff",
+   "seg_ai": [
+    "char",
+    "char",
+    "jiazhu",
+    "char"
+   ],
+   "seg_ref": [
+    "char",
+    "jiazhu",
+    "char"
+   ]
+  },
+  {
+   "key": "136:1",
+   "n_seg_ai": 3,
+   "n_seg_ref": 3,
+   "verdict": "agree",
+   "diff": []
+  },
+  {
+   "key": "137:5",
+   "n_seg_ai": 2,
+   "n_seg_ref": 2,
+   "verdict": "agree",
+   "diff": []
+  },
+  {
+   "key": "137:8",
+   "n_seg_ai": 3,
+   "n_seg_ref": 2,
+   "verdict": "seg_diff",
+   "seg_ai": [
+    "char",
+    "char",
+    "jiazhu"
+   ],
+   "seg_ref": [
+    "char",
+    "jiazhu"
+   ]
+  },
+  {
+   "key": "138:9",
+   "n_seg_ai": 5,
+   "n_seg_ref": 5,
+   "verdict": "agree",
+   "diff": []
+  },
+  {
+   "key": "138:10",
+   "n_seg_ai": 4,
+   "n_seg_ref": 3,
+   "verdict": "seg_diff",
+   "seg_ai": [
+    "char",
+    "char",
+    "jiazhu",
+    "char"
+   ],
+   "seg_ref": [
+    "char",
+    "jiazhu",
+    "char"
+   ]
+  },
+  {
+   "key": "138:12",
+   "n_seg_ai": 3,
+   "n_seg_ref": 3,
+   "verdict": "agree",
+   "diff": []
+  },
+  {
+   "key": "139:12",
+   "n_seg_ai": 4,
+   "n_seg_ref": 3,
+   "verdict": "seg_diff",
+   "seg_ai": [
+    "char",
+    "jiazhu",
+    "char",
+    "jiazhu"
+   ],
+   "seg_ref": [
+    "char",
+    "jiazhu",
+    "char"
+   ]
+  },
+  {
+   "key": "140:1",
+   "n_seg_ai": 7,
+   "n_seg_ref": 7,
+   "verdict": "agree",
+   "diff": []
+  },
+  {
+   "key": "143:7",
+   "n_seg_ai": 3,
+   "n_seg_ref": 3,
+   "verdict": "count_diff",
+   "diff": [
+    {
+     "seg": 0,
+     "type": "char",
+     "row": "",
+     "verdict": "count_diff",
+     "n_ai": 11,
+     "n_ref": 12,
+     "max_inner_dev": null
+    },
+    {
+     "seg": 1,
+     "type": "jiazhu",
+     "row": "a",
+     "verdict": "count_diff",
+     "n_ai": 2,
+     "n_ref": 1,
+     "max_inner_dev": null
+    },
+    {
+     "seg": 1,
+     "type": "jiazhu",
+     "row": "b",
+     "verdict": "count_diff",
+     "n_ai": 1,
+     "n_ref": 0,
+     "max_inner_dev": null
+    }
+   ]
+  },
+  {
+   "key": "146:7",
+   "n_seg_ai": 5,
+   "n_seg_ref": 5,
+   "verdict": "agree",
+   "diff": []
+  },
+  {
+   "key": "147:11",
+   "n_seg_ai": 4,
+   "n_seg_ref": 5,
+   "verdict": "seg_diff",
+   "seg_ai": [
+    "jiazhu",
+    "char",
+    "jiazhu",
+    "char"
+   ],
+   "seg_ref": [
+    "char",
+    "jiazhu",
+    "char",
+    "jiazhu",
+    "char"
+   ]
+  },
+  {
+   "key": "162:6",
+   "verdict": "skip",
+   "why": "参照列不是纯正文单字列或缺失"
+  }
+ ]
+}
