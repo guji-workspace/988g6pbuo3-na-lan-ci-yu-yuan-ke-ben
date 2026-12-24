@@ -1,0 +1,1149 @@
+{
+ "summary": {
+  "columns": 100,
+  "scored": 74,
+  "agree": 53,
+  "cut_diff": 2,
+  "count_diff": 12,
+  "seg_diff": 7,
+  "unsure": 10,
+  "skip": 16,
+  "agree_rate": 0.716,
+  "count_agree_rate": 0.743
+ },
+ "rows": [
+  {
+   "key": "4:1",
+   "n_ai": 5,
+   "n_ref": 5,
+   "pitch": 47.9,
+   "max_inner_dev": 0.09,
+   "max_outer_dev": 0.079,
+   "verdict": "agree"
+  },
+  {
+   "key": "4:8",
+   "n_ai": 23,
+   "n_ref": 23,
+   "pitch": 47.1,
+   "max_inner_dev": 0.206,
+   "max_outer_dev": 0.414,
+   "verdict": "agree"
+  },
+  {
+   "key": "12:3",
+   "n_ai": 23,
+   "n_ref": 23,
+   "pitch": 47.1,
+   "max_inner_dev": 0.186,
+   "max_outer_dev": 0.545,
+   "verdict": "agree"
+  },
+  {
+   "key": "21:11",
+   "n_ai": 23,
+   "n_ref": 23,
+   "pitch": 47.1,
+   "max_inner_dev": 0.096,
+   "max_outer_dev": 0.4,
+   "verdict": "agree"
+  },
+  {
+   "key": "27:7",
+   "n_ai": 23,
+   "n_ref": 23,
+   "pitch": 47.1,
+   "max_inner_dev": 0.107,
+   "max_outer_dev": 0.323,
+   "verdict": "agree"
+  },
+  {
+   "key": "29:7",
+   "n_ai": 23,
+   "n_ref": 23,
+   "pitch": 47.2,
+   "max_inner_dev": 0.14,
+   "max_outer_dev": 0.185,
+   "verdict": "agree"
+  },
+  {
+   "key": "30:5",
+   "n_ai": 23,
+   "n_ref": 23,
+   "pitch": 48.0,
+   "max_inner_dev": 0.174,
+   "max_outer_dev": 0.182,
+   "verdict": "agree"
+  },
+  {
+   "key": "32:7",
+   "n_ai": 23,
+   "n_ref": 23,
+   "pitch": 48.2,
+   "max_inner_dev": 0.081,
+   "max_outer_dev": 0.57,
+   "verdict": "agree"
+  },
+  {
+   "key": "43:3",
+   "n_ai": 23,
+   "n_ref": 23,
+   "pitch": 48.1,
+   "max_inner_dev": 0.096,
+   "max_outer_dev": 0.362,
+   "verdict": "agree"
+  },
+  {
+   "key": "49:4",
+   "n_ai": 15,
+   "n_ref": 15,
+   "pitch": 48.2,
+   "max_inner_dev": 0.122,
+   "max_outer_dev": 0.264,
+   "verdict": "agree"
+  },
+  {
+   "key": "49:10",
+   "verdict": "unsure",
+   "n_ai": 23,
+   "n_ref": 22,
+   "note": "第22格为空白（盈与夜之间整格无字），n 含该空格"
+  },
+  {
+   "key": "54:10",
+   "verdict": "unsure",
+   "n_ai": 23,
+   "n_ref": 22,
+   "note": "第22格为空白（卿与末之间整格无字），n 含该空格"
+  },
+  {
+   "key": "55:3",
+   "verdict": "unsure",
+   "n_ai": 2,
+   "n_ref": 5,
+   "note": "仅前2字清晰（無言），其后整列为背面透字，未标"
+  },
+  {
+   "key": "63:3",
+   "verdict": "unsure",
+   "n_ai": 1,
+   "n_ref": 1,
+   "note": "仅1字（又），其余为背面透字"
+  },
+  {
+   "key": "68:11",
+   "verdict": "unsure",
+   "n_ai": 1,
+   "n_ref": 1,
+   "note": "仅1字（遙），其余为背面透字"
+  },
+  {
+   "key": "69:4",
+   "n_ai": 22,
+   "n_ref": 22,
+   "pitch": 47.8,
+   "max_inner_dev": 0.178,
+   "max_outer_dev": 0.345,
+   "verdict": "agree"
+  },
+  {
+   "key": "70:7",
+   "verdict": "unsure",
+   "n_ai": 1,
+   "n_ref": 1,
+   "note": "仅1字（又），其余空白"
+  },
+  {
+   "key": "72:1",
+   "n_ai": 22,
+   "n_ref": 22,
+   "pitch": 47.8,
+   "max_inner_dev": 0.097,
+   "max_outer_dev": 0.67,
+   "verdict": "agree"
+  },
+  {
+   "key": "85:7",
+   "n_ai": 3,
+   "n_ref": 3,
+   "pitch": 50.0,
+   "max_inner_dev": 0.04,
+   "max_outer_dev": 0.081,
+   "verdict": "agree"
+  },
+  {
+   "key": "93:11",
+   "verdict": "skip",
+   "why": "框内含双行小注（顶部三/通、底部作/一）、中段整段空白，且框宽含相邻大字列，非纯正文单字列"
+  },
+  {
+   "key": "98:5",
+   "n_ai": 23,
+   "n_ref": 23,
+   "pitch": 46.9,
+   "max_inner_dev": 0.096,
+   "max_outer_dev": 0.516,
+   "verdict": "agree"
+  },
+  {
+   "key": "104:10",
+   "n_ai": 15,
+   "n_ref": 16,
+   "pitch": 48.0,
+   "verdict": "count_diff"
+  },
+  {
+   "key": "106:5",
+   "verdict": "unsure",
+   "n_ai": 1,
+   "n_ref": 1,
+   "note": "仅1字（又），其余为背面透字"
+  },
+  {
+   "key": "108:10",
+   "n_ai": 15,
+   "n_ref": 15,
+   "pitch": 47.1,
+   "max_inner_dev": 1.012,
+   "max_outer_dev": 0.072,
+   "verdict": "cut_diff"
+  },
+  {
+   "key": "109:1",
+   "n_ai": 23,
+   "n_ref": 23,
+   "pitch": 48.0,
+   "max_inner_dev": 0.076,
+   "max_outer_dev": 0.396,
+   "verdict": "agree"
+  },
+  {
+   "key": "109:10",
+   "n_ai": 23,
+   "n_ref": 23,
+   "pitch": 48.0,
+   "max_inner_dev": 1.117,
+   "max_outer_dev": 0.436,
+   "verdict": "cut_diff"
+  },
+  {
+   "key": "114:11",
+   "n_ai": 23,
+   "n_ref": 23,
+   "pitch": 48.1,
+   "max_inner_dev": 0.113,
+   "max_outer_dev": 0.388,
+   "verdict": "agree"
+  },
+  {
+   "key": "117:5",
+   "n_ai": 23,
+   "n_ref": 23,
+   "pitch": 47.0,
+   "max_inner_dev": 0.069,
+   "max_outer_dev": 0.381,
+   "verdict": "agree"
+  },
+  {
+   "key": "125:8",
+   "n_ai": 23,
+   "n_ref": 23,
+   "pitch": 46.7,
+   "max_inner_dev": 0.12,
+   "max_outer_dev": 0.543,
+   "verdict": "agree"
+  },
+  {
+   "key": "125:12",
+   "n_ai": 23,
+   "n_ref": 23,
+   "pitch": 47.8,
+   "max_inner_dev": 0.082,
+   "max_outer_dev": 0.388,
+   "verdict": "agree"
+  },
+  {
+   "key": "130:6",
+   "n_ai": 4,
+   "n_ref": 4,
+   "pitch": 49.7,
+   "max_inner_dev": 0.015,
+   "max_outer_dev": 0.175,
+   "verdict": "agree"
+  },
+  {
+   "key": "132:12",
+   "n_ai": 23,
+   "n_ref": 23,
+   "pitch": 48.1,
+   "max_inner_dev": 0.119,
+   "max_outer_dev": 0.376,
+   "verdict": "agree"
+  },
+  {
+   "key": "137:2",
+   "n_ai": 19,
+   "n_ref": 19,
+   "pitch": 48.0,
+   "max_inner_dev": 0.162,
+   "max_outer_dev": 0.304,
+   "verdict": "agree"
+  },
+  {
+   "key": "142:1",
+   "verdict": "unsure",
+   "n_ai": 23,
+   "n_ref": 22,
+   "note": "第12格为空白（许与曰之间整格无字），n 含该空格"
+  },
+  {
+   "key": "145:5",
+   "n_ai": 23,
+   "n_ref": 23,
+   "pitch": 47.0,
+   "max_inner_dev": 0.084,
+   "max_outer_dev": 0.695,
+   "verdict": "agree"
+  },
+  {
+   "key": "151:6",
+   "n_ai": 4,
+   "n_ref": 4,
+   "pitch": 49.5,
+   "max_inner_dev": 0.058,
+   "max_outer_dev": 0.139,
+   "verdict": "agree"
+  },
+  {
+   "key": "154:6",
+   "verdict": "unsure",
+   "n_ai": 23,
+   "n_ref": 22,
+   "note": "第22格为空白（回与一之间整格无字），n 含该空格"
+  },
+  {
+   "key": "154:10",
+   "verdict": "unsure",
+   "n_ai": 23,
+   "n_ref": 22,
+   "note": "第22格为空白（閒与蛺之间整格无字），n 含该空格"
+  },
+  {
+   "key": "157:9",
+   "n_ai": 22,
+   "n_ref": 22,
+   "pitch": 46.9,
+   "max_inner_dev": 0.138,
+   "max_outer_dev": 0.363,
+   "verdict": "agree"
+  },
+  {
+   "key": "166:6",
+   "n_ai": 23,
+   "n_ref": 23,
+   "pitch": 47.4,
+   "max_inner_dev": 0.072,
+   "max_outer_dev": 0.454,
+   "verdict": "agree"
+  },
+  {
+   "key": "9:9",
+   "n_seg_ai": 1,
+   "n_seg_ref": 8,
+   "verdict": "seg_diff",
+   "seg_ai": [
+    "char"
+   ],
+   "seg_ref": [
+    "jiazhu",
+    "char",
+    "jiazhu",
+    "char",
+    "jiazhu",
+    "char",
+    "jiazhu",
+    "char"
+   ]
+  },
+  {
+   "key": "9:11",
+   "n_seg_ai": 1,
+   "n_seg_ref": 10,
+   "verdict": "seg_diff",
+   "seg_ai": [
+    "char"
+   ],
+   "seg_ref": [
+    "jiazhu",
+    "char",
+    "jiazhu",
+    "char",
+    "jiazhu",
+    "char",
+    "jiazhu",
+    "char",
+    "jiazhu",
+    "char"
+   ]
+  },
+  {
+   "key": "29:9",
+   "n_seg_ai": 1,
+   "n_seg_ref": 2,
+   "verdict": "seg_diff",
+   "seg_ai": [
+    "char"
+   ],
+   "seg_ref": [
+    "jiazhu",
+    "char"
+   ]
+  },
+  {
+   "key": "34:5",
+   "n_seg_ai": 2,
+   "n_seg_ref": 2,
+   "verdict": "seg_diff",
+   "seg_ai": [
+    "char",
+    "solo"
+   ],
+   "seg_ref": [
+    "char",
+    "jiazhu"
+   ]
+  },
+  {
+   "key": "35:4",
+   "n_seg_ai": 2,
+   "n_seg_ref": 2,
+   "verdict": "seg_diff",
+   "seg_ai": [
+    "char",
+    "solo"
+   ],
+   "seg_ref": [
+    "char",
+    "jiazhu"
+   ]
+  },
+  {
+   "key": "38:3",
+   "n_seg_ai": 3,
+   "n_seg_ref": 3,
+   "verdict": "count_diff",
+   "diff": [
+    {
+     "seg": 0,
+     "type": "char",
+     "row": "",
+     "verdict": "count_diff",
+     "n_ai": 3,
+     "n_ref": 4,
+     "max_inner_dev": null
+    },
+    {
+     "seg": 1,
+     "type": "solo",
+     "row": "",
+     "verdict": "count_diff",
+     "n_ai": 2,
+     "n_ref": 1,
+     "max_inner_dev": null
+    }
+   ]
+  },
+  {
+   "key": "38:11",
+   "n_seg_ai": 3,
+   "n_seg_ref": 3,
+   "verdict": "seg_diff",
+   "seg_ai": [
+    "char",
+    "solo",
+    "char"
+   ],
+   "seg_ref": [
+    "char",
+    "jiazhu",
+    "char"
+   ]
+  },
+  {
+   "key": "40:8",
+   "n_seg_ai": 3,
+   "n_seg_ref": 3,
+   "verdict": "agree",
+   "diff": []
+  },
+  {
+   "key": "42:7",
+   "n_seg_ai": 5,
+   "n_seg_ref": 5,
+   "verdict": "count_diff",
+   "diff": [
+    {
+     "seg": 2,
+     "type": "char",
+     "row": "",
+     "verdict": "count_diff",
+     "n_ai": 14,
+     "n_ref": 15,
+     "max_inner_dev": null
+    },
+    {
+     "seg": 3,
+     "type": "jiazhu",
+     "row": "a",
+     "verdict": "count_diff",
+     "n_ai": 2,
+     "n_ref": 1,
+     "max_inner_dev": null
+    },
+    {
+     "seg": 3,
+     "type": "jiazhu",
+     "row": "b",
+     "verdict": "count_diff",
+     "n_ai": 1,
+     "n_ref": 0,
+     "max_inner_dev": null
+    }
+   ]
+  },
+  {
+   "key": "47:9",
+   "n_seg_ai": 3,
+   "n_seg_ref": 3,
+   "verdict": "agree",
+   "diff": []
+  },
+  {
+   "key": "47:10",
+   "n_seg_ai": 3,
+   "n_seg_ref": 3,
+   "verdict": "agree",
+   "diff": []
+  },
+  {
+   "key": "48:5",
+   "n_seg_ai": 3,
+   "n_seg_ref": 3,
+   "verdict": "count_diff",
+   "diff": [
+    {
+     "seg": 1,
+     "type": "jiazhu",
+     "row": "a",
+     "verdict": "count_diff",
+     "n_ai": 2,
+     "n_ref": 1,
+     "max_inner_dev": null
+    }
+   ]
+  },
+  {
+   "key": "52:9",
+   "n_seg_ai": 3,
+   "n_seg_ref": 3,
+   "verdict": "agree",
+   "diff": []
+  },
+  {
+   "key": "53:1",
+   "n_seg_ai": 3,
+   "n_seg_ref": 3,
+   "verdict": "agree",
+   "diff": []
+  },
+  {
+   "key": "53:9",
+   "n_seg_ai": 4,
+   "n_seg_ref": 4,
+   "verdict": "agree",
+   "diff": []
+  },
+  {
+   "key": "54:4",
+   "n_seg_ai": 3,
+   "n_seg_ref": 3,
+   "verdict": "count_diff",
+   "diff": [
+    {
+     "seg": 0,
+     "type": "char",
+     "row": "",
+     "verdict": "count_diff",
+     "n_ai": 13,
+     "n_ref": 14,
+     "max_inner_dev": null
+    }
+   ]
+  },
+  {
+   "key": "54:11",
+   "n_seg_ai": 3,
+   "n_seg_ref": 3,
+   "verdict": "agree",
+   "diff": []
+  },
+  {
+   "key": "55:12",
+   "n_seg_ai": 3,
+   "n_seg_ref": 3,
+   "verdict": "agree",
+   "diff": []
+  },
+  {
+   "key": "57:3",
+   "verdict": "skip",
+   "why": "参照列不是纯正文单字列或缺失"
+  },
+  {
+   "key": "57:4",
+   "n_seg_ai": 3,
+   "n_seg_ref": 3,
+   "verdict": "agree",
+   "diff": []
+  },
+  {
+   "key": "64:11",
+   "n_seg_ai": 2,
+   "n_seg_ref": 2,
+   "verdict": "agree",
+   "diff": []
+  },
+  {
+   "key": "66:12",
+   "verdict": "skip",
+   "why": "参照列不是纯正文单字列或缺失"
+  },
+  {
+   "key": "67:3",
+   "n_seg_ai": 3,
+   "n_seg_ref": 3,
+   "verdict": "agree",
+   "diff": []
+  },
+  {
+   "key": "77:1",
+   "n_seg_ai": 3,
+   "n_seg_ref": 3,
+   "verdict": "agree",
+   "diff": []
+  },
+  {
+   "key": "77:9",
+   "n_seg_ai": 9,
+   "n_seg_ref": 9,
+   "verdict": "count_diff",
+   "diff": [
+    {
+     "seg": 1,
+     "type": "jiazhu",
+     "row": "a",
+     "verdict": "count_diff",
+     "n_ai": 2,
+     "n_ref": 1,
+     "max_inner_dev": null
+    },
+    {
+     "seg": 1,
+     "type": "jiazhu",
+     "row": "b",
+     "verdict": "count_diff",
+     "n_ai": 2,
+     "n_ref": 1,
+     "max_inner_dev": null
+    },
+    {
+     "seg": 2,
+     "type": "char",
+     "row": "",
+     "verdict": "count_diff",
+     "n_ai": 3,
+     "n_ref": 4,
+     "max_inner_dev": null
+    },
+    {
+     "seg": 4,
+     "type": "char",
+     "row": "",
+     "verdict": "count_diff",
+     "n_ai": 2,
+     "n_ref": 3,
+     "max_inner_dev": null
+    },
+    {
+     "seg": 5,
+     "type": "jiazhu",
+     "row": "a",
+     "verdict": "count_diff",
+     "n_ai": 2,
+     "n_ref": 1,
+     "max_inner_dev": null
+    },
+    {
+     "seg": 5,
+     "type": "jiazhu",
+     "row": "b",
+     "verdict": "count_diff",
+     "n_ai": 1,
+     "n_ref": 0,
+     "max_inner_dev": null
+    },
+    {
+     "seg": 6,
+     "type": "char",
+     "row": "",
+     "verdict": "count_diff",
+     "n_ai": 3,
+     "n_ref": 4,
+     "max_inner_dev": null
+    },
+    {
+     "seg": 7,
+     "type": "jiazhu",
+     "row": "a",
+     "verdict": "count_diff",
+     "n_ai": 3,
+     "n_ref": 2,
+     "max_inner_dev": null
+    },
+    {
+     "seg": 7,
+     "type": "jiazhu",
+     "row": "b",
+     "verdict": "count_diff",
+     "n_ai": 2,
+     "n_ref": 1,
+     "max_inner_dev": null
+    }
+   ]
+  },
+  {
+   "key": "77:10",
+   "verdict": "skip",
+   "why": "参照列不是纯正文单字列或缺失"
+  },
+  {
+   "key": "81:10",
+   "verdict": "skip",
+   "why": "参照列不是纯正文单字列或缺失"
+  },
+  {
+   "key": "82:2",
+   "verdict": "skip",
+   "why": "参照列不是纯正文单字列或缺失"
+  },
+  {
+   "key": "82:12",
+   "n_seg_ai": 3,
+   "n_seg_ref": 3,
+   "verdict": "agree",
+   "diff": []
+  },
+  {
+   "key": "93:10",
+   "n_seg_ai": 2,
+   "n_seg_ref": 2,
+   "verdict": "count_diff",
+   "diff": [
+    {
+     "seg": 0,
+     "type": "char",
+     "row": "",
+     "verdict": "cut_diff",
+     "n_ai": 20,
+     "n_ref": 20,
+     "max_inner_dev": 1.095
+    },
+    {
+     "seg": 1,
+     "type": "jiazhu",
+     "row": "a",
+     "verdict": "count_diff",
+     "n_ai": 3,
+     "n_ref": 2,
+     "max_inner_dev": null
+    },
+    {
+     "seg": 1,
+     "type": "jiazhu",
+     "row": "b",
+     "verdict": "count_diff",
+     "n_ai": 3,
+     "n_ref": 2,
+     "max_inner_dev": null
+    }
+   ]
+  },
+  {
+   "key": "96:4",
+   "n_seg_ai": 8,
+   "n_seg_ref": 8,
+   "verdict": "count_diff",
+   "diff": [
+    {
+     "seg": 3,
+     "type": "char",
+     "row": "",
+     "verdict": "count_diff",
+     "n_ai": 4,
+     "n_ref": 5,
+     "max_inner_dev": null
+    },
+    {
+     "seg": 4,
+     "type": "jiazhu",
+     "row": "a",
+     "verdict": "count_diff",
+     "n_ai": 2,
+     "n_ref": 1,
+     "max_inner_dev": null
+    },
+    {
+     "seg": 4,
+     "type": "jiazhu",
+     "row": "b",
+     "verdict": "count_diff",
+     "n_ai": 1,
+     "n_ref": 0,
+     "max_inner_dev": null
+    }
+   ]
+  },
+  {
+   "key": "96:11",
+   "n_seg_ai": 5,
+   "n_seg_ref": 5,
+   "verdict": "agree",
+   "diff": []
+  },
+  {
+   "key": "97:1",
+   "verdict": "skip",
+   "why": "参照列不是纯正文单字列或缺失"
+  },
+  {
+   "key": "97:2",
+   "verdict": "skip",
+   "why": "参照列不是纯正文单字列或缺失"
+  },
+  {
+   "key": "98:7",
+   "n_seg_ai": 3,
+   "n_seg_ref": 3,
+   "verdict": "agree",
+   "diff": []
+  },
+  {
+   "key": "102:7",
+   "n_seg_ai": 6,
+   "n_seg_ref": 6,
+   "verdict": "count_diff",
+   "diff": [
+    {
+     "seg": 0,
+     "type": "char",
+     "row": "",
+     "verdict": "count_diff",
+     "n_ai": 4,
+     "n_ref": 6,
+     "max_inner_dev": null
+    },
+    {
+     "seg": 1,
+     "type": "jiazhu",
+     "row": "a",
+     "verdict": "count_diff",
+     "n_ai": 3,
+     "n_ref": 1,
+     "max_inner_dev": null
+    },
+    {
+     "seg": 1,
+     "type": "jiazhu",
+     "row": "b",
+     "verdict": "count_diff",
+     "n_ai": 3,
+     "n_ref": 1,
+     "max_inner_dev": null
+    },
+    {
+     "seg": 2,
+     "type": "char",
+     "row": "",
+     "verdict": "count_diff",
+     "n_ai": 5,
+     "n_ref": 6,
+     "max_inner_dev": null
+    },
+    {
+     "seg": 3,
+     "type": "jiazhu",
+     "row": "a",
+     "verdict": "count_diff",
+     "n_ai": 2,
+     "n_ref": 1,
+     "max_inner_dev": null
+    },
+    {
+     "seg": 3,
+     "type": "jiazhu",
+     "row": "b",
+     "verdict": "count_diff",
+     "n_ai": 2,
+     "n_ref": 1,
+     "max_inner_dev": null
+    }
+   ]
+  },
+  {
+   "key": "102:8",
+   "verdict": "skip",
+   "why": "参照列不是纯正文单字列或缺失"
+  },
+  {
+   "key": "102:10",
+   "n_seg_ai": 3,
+   "n_seg_ref": 3,
+   "verdict": "count_diff",
+   "diff": [
+    {
+     "seg": 0,
+     "type": "char",
+     "row": "",
+     "verdict": "count_diff",
+     "n_ai": 6,
+     "n_ref": 7,
+     "max_inner_dev": null
+    },
+    {
+     "seg": 1,
+     "type": "jiazhu",
+     "row": "a",
+     "verdict": "count_diff",
+     "n_ai": 2,
+     "n_ref": 1,
+     "max_inner_dev": null
+    },
+    {
+     "seg": 1,
+     "type": "jiazhu",
+     "row": "b",
+     "verdict": "count_diff",
+     "n_ai": 1,
+     "n_ref": 0,
+     "max_inner_dev": null
+    }
+   ]
+  },
+  {
+   "key": "107:9",
+   "verdict": "skip",
+   "why": "参照列不是纯正文单字列或缺失"
+  },
+  {
+   "key": "109:7",
+   "verdict": "skip",
+   "why": "参照列不是纯正文单字列或缺失"
+  },
+  {
+   "key": "116:6",
+   "n_seg_ai": 3,
+   "n_seg_ref": 3,
+   "verdict": "count_diff",
+   "diff": [
+    {
+     "seg": 0,
+     "type": "char",
+     "row": "",
+     "verdict": "count_diff",
+     "n_ai": 12,
+     "n_ref": 13,
+     "max_inner_dev": null
+    },
+    {
+     "seg": 1,
+     "type": "jiazhu",
+     "row": "a",
+     "verdict": "count_diff",
+     "n_ai": 2,
+     "n_ref": 1,
+     "max_inner_dev": null
+    },
+    {
+     "seg": 1,
+     "type": "jiazhu",
+     "row": "b",
+     "verdict": "count_diff",
+     "n_ai": 1,
+     "n_ref": 0,
+     "max_inner_dev": null
+    }
+   ]
+  },
+  {
+   "key": "116:11",
+   "n_seg_ai": 3,
+   "n_seg_ref": 3,
+   "verdict": "agree",
+   "diff": []
+  },
+  {
+   "key": "124:6",
+   "n_seg_ai": 3,
+   "n_seg_ref": 3,
+   "verdict": "agree",
+   "diff": []
+  },
+  {
+   "key": "126:7",
+   "n_seg_ai": 3,
+   "n_seg_ref": 3,
+   "verdict": "agree",
+   "diff": []
+  },
+  {
+   "key": "126:9",
+   "n_seg_ai": 3,
+   "n_seg_ref": 3,
+   "verdict": "agree",
+   "diff": []
+  },
+  {
+   "key": "129:5",
+   "n_seg_ai": 3,
+   "n_seg_ref": 3,
+   "verdict": "agree",
+   "diff": []
+  },
+  {
+   "key": "135:3",
+   "n_seg_ai": 1,
+   "n_seg_ref": 1,
+   "verdict": "agree",
+   "diff": []
+  },
+  {
+   "key": "136:1",
+   "n_seg_ai": 3,
+   "n_seg_ref": 3,
+   "verdict": "agree",
+   "diff": []
+  },
+  {
+   "key": "137:5",
+   "n_seg_ai": 2,
+   "n_seg_ref": 2,
+   "verdict": "agree",
+   "diff": []
+  },
+  {
+   "key": "137:8",
+   "verdict": "skip",
+   "why": "参照列不是纯正文单字列或缺失"
+  },
+  {
+   "key": "139:12",
+   "n_seg_ai": 4,
+   "n_seg_ref": 3,
+   "verdict": "seg_diff",
+   "seg_ai": [
+    "char",
+    "jiazhu",
+    "char",
+    "jiazhu"
+   ],
+   "seg_ref": [
+    "char",
+    "jiazhu",
+    "char"
+   ]
+  },
+  {
+   "key": "140:1",
+   "n_seg_ai": 7,
+   "n_seg_ref": 7,
+   "verdict": "count_diff",
+   "diff": [
+    {
+     "seg": 5,
+     "type": "char",
+     "row": "",
+     "verdict": "count_diff",
+     "n_ai": 5,
+     "n_ref": 6,
+     "max_inner_dev": null
+    },
+    {
+     "seg": 6,
+     "type": "jiazhu",
+     "row": "a",
+     "verdict": "cut_diff",
+     "n_ai": 2,
+     "n_ref": 2,
+     "max_inner_dev": 0.799
+    },
+    {
+     "seg": 6,
+     "type": "jiazhu",
+     "row": "b",
+     "verdict": "cut_diff",
+     "n_ai": 2,
+     "n_ref": 2,
+     "max_inner_dev": 0.773
+    }
+   ]
+  },
+  {
+   "key": "140:2",
+   "verdict": "skip",
+   "why": "参照列不是纯正文单字列或缺失"
+  },
+  {
+   "key": "143:5",
+   "verdict": "skip",
+   "why": "参照列不是纯正文单字列或缺失"
+  },
+  {
+   "key": "144:7",
+   "n_seg_ai": 3,
+   "n_seg_ref": 3,
+   "verdict": "agree",
+   "diff": []
+  },
+  {
+   "key": "145:9",
+   "n_seg_ai": 1,
+   "n_seg_ref": 1,
+   "verdict": "agree",
+   "diff": []
+  },
+  {
+   "key": "146:6",
+   "n_seg_ai": 3,
+   "n_seg_ref": 3,
+   "verdict": "agree",
+   "diff": []
+  },
+  {
+   "key": "146:7",
+   "n_seg_ai": 5,
+   "n_seg_ref": 5,
+   "verdict": "agree",
+   "diff": []
+  },
+  {
+   "key": "148:2",
+   "verdict": "skip",
+   "why": "参照列不是纯正文单字列或缺失"
+  },
+  {
+   "key": "162:6",
+   "verdict": "skip",
+   "why": "参照列不是纯正文单字列或缺失"
+  }
+ ]
+}
