@@ -48,3 +48,9 @@ steps:
     glyph_review: {status: done, on: 2026-12-19, note: "人审两批 733 格入库；冷启动三批 AI 盲读闸入库 6071 例（H-cold-01-1219a/b/c，盲读 210+60 格确认错 ≤1 格）；前 100 常用字 84 个≥15 例、94 个≥10 例；人/八、住/佳、日/曰 等混用/形近对不入；selfcheck 过、db push --with-glyph、snapshot pin 1、upload、pin-verify 过，册 yaml glyph_pin: 1"}
     exit_check: {status: partial, on: 2026-12-19, note: "放行 96.27%、正文 96.25%、常用字刻例过线；切分：8 页缺列／并列（5、23、77、88、93、102、137、159，合计约 400 格），未做 AI 盲标 col_exact，用页内格数＝识典字数作代理（107/165 页完全相等、142 页差≤1）；用户 12-19 在 G1 卡上点头放行（缺列页进 2b 修），第一步出口通过"}
     book_text_entry: {status: pending, note: "首次出包前建 book-text 条目骨架，再 u_migrate、uid init；首发前 GUJI_AUTO_ONLINE_LISTS=0"}
+
+# 待补到 Jira GUJI-807（本会话没有 Jira 写入工具，12-24）
+jira_807_pending:
+  - "纳兰词 cv c393fa85 回放通过：誌、舞、二、三复原；放行 96.9%（27905/28787）；册内 thin_only 补丁可去"
+  - "纳兰词 4 条错刻例已撤并改字（寒→塞、舊→蕉、掠→涼、淸→倩），pin 2 已传核验，glyph_pin=2；此/比 01:84:5:2 待审"
+  - "两框坏格 01:20:6:15、01:116:6:13 还在看切分；缺列页 137/159/93/77/88/102 与盲标进行中"
