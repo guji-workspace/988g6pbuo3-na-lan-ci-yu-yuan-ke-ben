@@ -1,0 +1,271 @@
+  工作区 /home/user/988g6pbuo3-na-lan-ci-yu-yuan-ke-ben  册 01
+  --force：格级复用关闭（GUJI_NO_REUSE=1），每格重算
+按可选步骤开关跳过：glyph_ocr, glyph_candidate, glyph_vis（rare_candidates 无下游在读时自动跳过，点名 `guji step rare_candidates` 才跑）
+  页：--pages 5,20,30,41,56,83,108,134,141,171,172 → 11 页（全册 176 页）
+== border_detect 1b 版框界行：11 页
+[1/231] 0% border_detect p5: 完成 4.36s
+[2/231] 0% border_detect p20: 完成 3.35s
+[3/231] 1% border_detect p30: 完成 1.71s
+[4/231] 1% border_detect p41: 完成 1.29s
+[5/231] 2% border_detect p56: 完成 1.30s
+[6/231] 2% border_detect p83: 完成 3.01s
+[7/231] 3% border_detect p108: 完成 1.70s
+[8/231] 3% border_detect p134: 完成 2.09s
+[9/231] 3% border_detect p141: 完成 3.01s
+[10/231] 4% border_detect p171: 完成 1.92s
+[11/231] 4% border_detect p172: 完成 3.66s
+== border_detect_gate 1 版面出口闸：11 页
+[12/231] 5% border_detect_gate p5: 完成 0.18s
+[13/231] 5% border_detect_gate p20: 完成 0.17s
+[14/231] 6% border_detect_gate p30: 完成 0.17s
+[15/231] 6% border_detect_gate p41: 完成 0.20s
+[16/231] 6% border_detect_gate p56: 完成 0.18s
+[17/231] 7% border_detect_gate p83: 完成 0.17s
+[18/231] 7% border_detect_gate p108: 完成 0.17s
+[19/231] 8% border_detect_gate p134: 完成 0.18s
+[20/231] 8% border_detect_gate p141: 完成 0.17s
+[21/231] 9% border_detect_gate p171: 完成 0.17s
+[22/231] 9% border_detect_gate p172: 完成 0.17s
+== seal_detect 1c 印章定位：11 页
+[23/231] 9% seal_detect p5: 完成 0.43s
+[24/231] 10% seal_detect p20: 完成 0.25s
+[25/231] 10% seal_detect p30: 完成 0.30s
+[26/231] 11% seal_detect p41: 完成 0.25s
+[27/231] 11% seal_detect p56: 完成 0.36s
+[28/231] 12% seal_detect p83: 完成 0.24s
+[29/231] 12% seal_detect p108: 完成 0.24s
+[30/231] 12% seal_detect p134: 完成 0.24s
+[31/231] 13% seal_detect p141: 完成 0.25s
+[32/231] 13% seal_detect p171: 完成 0.36s
+[33/231] 14% seal_detect p172: 完成 0.38s
+== column_warp 2a 单列拉直（射影 + 去噪）：11 页
+[34/231] 14% column_warp p5: 完成 0.25s
+[35/231] 15% column_warp p20: 完成 0.38s
+[36/231] 15% column_warp p30: 完成 0.38s
+[37/231] 16% column_warp p41: 完成 0.38s
+[38/231] 16% column_warp p56: 完成 0.39s
+[39/231] 16% column_warp p83: 完成 0.39s
+[40/231] 17% column_warp p108: 完成 0.24s
+[41/231] 17% column_warp p134: 完成 0.40s
+[42/231] 18% column_warp p141: 完成 0.39s
+[43/231] 18% column_warp p171: 完成 0.24s
+[44/231] 19% column_warp p172: 完成 0.24s
+== column_band 2b 定字带左右边（竖直墨量投影、抹界行）：11 页
+[45/231] 19% column_band p5: 完成 0.05s
+[46/231] 19% column_band p20: 完成 0.07s
+[47/231] 20% column_band p30: 完成 0.06s
+[48/231] 20% column_band p41: 完成 0.06s
+[49/231] 21% column_band p56: 完成 0.06s
+[50/231] 21% column_band p83: 完成 0.06s
+[51/231] 22% column_band p108: 完成 0.07s
+[52/231] 22% column_band p134: 完成 0.06s
+[53/231] 22% column_band p141: 完成 0.06s
+[54/231] 23% column_band p171: 完成 0.06s
+[55/231] 23% column_band p172: 完成 0.06s
+== column_end 2c 列端字（上下端抹版框）：11 页
+[56/231] 24% column_end p5: 完成 0.07s
+[57/231] 24% column_end p20: 完成 0.09s
+[58/231] 25% column_end p30: 完成 0.09s
+[59/231] 25% column_end p41: 完成 0.09s
+[60/231] 25% column_end p56: 完成 0.09s
+[61/231] 26% column_end p83: 完成 0.09s
+[62/231] 26% column_end p108: 完成 0.09s
+[63/231] 27% column_end p134: 完成 0.09s
+[64/231] 27% column_end p141: 完成 0.07s
+[65/231] 28% column_end p171: 完成 0.06s
+[66/231] 28% column_end p172: 完成 0.10s
+== column_geometry 2 列几何（文字带、格线范围、页级字距）：11 页
+[67/231] 29% column_geometry p5: 完成 0.02s
+[68/231] 29% column_geometry p20: 完成 0.03s
+[69/231] 29% column_geometry p30: 完成 0.03s
+[70/231] 30% column_geometry p41: 完成 0.03s
+[71/231] 30% column_geometry p56: 完成 0.03s
+[72/231] 31% column_geometry p83: 完成 0.03s
+[73/231] 31% column_geometry p108: 完成 0.03s
+[74/231] 32% column_geometry p134: 完成 0.03s
+[75/231] 32% column_geometry p141: 完成 0.03s
+[76/231] 32% column_geometry p171: 完成 0.03s
+[77/231] 33% column_geometry p172: 完成 0.03s
+== row_segment 2d 字间切分：11 页
+⚠️ manual-cells p5c7：列图几何变了，钉子已换算到新列图（最大位移 104.2px），送人核
+[78/231] 33% row_segment p5: 完成 6.09s
+[79/231] 34% row_segment p20: 完成 3.16s
+[80/231] 34% row_segment p30: 完成 4.03s
+[81/231] 35% row_segment p41: 完成 3.71s
+⚠️ manual-cells p56c12：列图几何变了，钉子已换算到新列图（最大位移 21.9px），送人核
+⚠️ manual-cells p56c11：列图几何变了，钉子已换算到新列图（最大位移 26.1px），送人核
+[82/231] 35% row_segment p56: 完成 2.20s
+[83/231] 35% row_segment p83: 完成 3.55s
+⚠️ manual-cells p108c10：列图几何变了，钉子已换算到新列图（最大位移 51.2px），送人核
+[84/231] 36% row_segment p108: 完成 1.94s
+[85/231] 36% row_segment p134: 完成 2.36s
+[86/231] 37% row_segment p141: 完成 5.50s
+[87/231] 37% row_segment p171: 完成 1.15s
+[88/231] 38% row_segment p172: 完成 3.31s
+== cell_shrink 2e 字框压缩：11 页
+[89/231] 38% cell_shrink p5: 完成 0.61s
+[90/231] 38% cell_shrink p20: 完成 0.85s
+[91/231] 39% cell_shrink p30: 完成 0.64s
+[92/231] 39% cell_shrink p41: 完成 0.58s
+[93/231] 40% cell_shrink p56: 完成 0.59s
+[94/231] 40% cell_shrink p83: 完成 0.62s
+[95/231] 41% cell_shrink p108: 完成 0.63s
+[96/231] 41% cell_shrink p134: 完成 0.88s
+[97/231] 41% cell_shrink p141: 完成 0.64s
+[98/231] 42% cell_shrink p171: 完成 0.64s
+[99/231] 42% cell_shrink p172: 完成 0.60s
+== cut_gate 2 切字出口闸（列级质量＋格级判据）：11 页
+[100/231] 43% cut_gate p5: 完成 0.85s
+[101/231] 43% cut_gate p20: 完成 1.29s
+[102/231] 44% cut_gate p30: 完成 0.75s
+[103/231] 44% cut_gate p41: 完成 1.01s
+[104/231] 45% cut_gate p56: 完成 0.59s
+[105/231] 45% cut_gate p83: 完成 0.85s
+[106/231] 45% cut_gate p108: 完成 0.78s
+[107/231] 46% cut_gate p134: 完成 1.17s
+[108/231] 46% cut_gate p141: 完成 0.94s
+[109/231] 47% cut_gate p171: 完成 0.75s
+[110/231] 47% cut_gate p172: 完成 1.14s
+== glyph_match 3a 字形库匹配：11 页
+[111/231] 48% glyph_match p5: 完成 7.37s
+[112/231] 48% glyph_match p20: 完成 9.31s
+[113/231] 48% glyph_match p30: 完成 4.85s
+[114/231] 49% glyph_match p41: 完成 5.42s
+[115/231] 49% glyph_match p56: 完成 6.03s
+[116/231] 50% glyph_match p83: 完成 5.87s
+[117/231] 50% glyph_match p108: 完成 5.57s
+[118/231] 51% glyph_match p134: 完成 8.19s
+[119/231] 51% glyph_match p141: 完成 6.37s
+[120/231] 51% glyph_match p171: 完成 5.82s
+[121/231] 52% glyph_match p172: 完成 6.26s
+== glyph_near 3b 形近字组分析：11 页
+[122/231] 52% glyph_near p5: 完成 3.96s
+[123/231] 53% glyph_near p20: 完成 3.00s
+[124/231] 53% glyph_near p30: 完成 0.52s
+[125/231] 54% glyph_near p41: 完成 0.65s
+[126/231] 54% glyph_near p56: 完成 0.64s
+[127/231] 54% glyph_near p83: 完成 0.25s
+[128/231] 55% glyph_near p108: 完成 0.70s
+[129/231] 55% glyph_near p134: 完成 0.30s
+[130/231] 56% glyph_near p141: 完成 0.74s
+[131/231] 56% glyph_near p171: 完成 0.37s
+[132/231] 57% glyph_near p172: 完成 0.33s
+== rare_candidates （旧）生僻字候选：11 页
+[133/231] 57% rare_candidates p5: 完成 2.50s
+[134/231] 58% rare_candidates p20: 完成 2.27s
+[135/231] 58% rare_candidates p30: 完成 0.96s
+[136/231] 58% rare_candidates p41: 完成 1.15s
+[137/231] 59% rare_candidates p56: 完成 1.06s
+[138/231] 59% rare_candidates p83: 完成 0.87s
+[139/231] 60% rare_candidates p108: 完成 0.92s
+[140/231] 60% rare_candidates p134: 完成 1.29s
+[141/231] 61% rare_candidates p141: 完成 1.04s
+[142/231] 61% rare_candidates p171: 完成 0.82s
+[143/231] 61% rare_candidates p172: 完成 0.94s
+== cell_traits 3d 字块图其他特征：11 页
+[144/231] 62% cell_traits p5: 完成 0.18s
+[145/231] 62% cell_traits p20: 完成 0.21s
+[146/231] 63% cell_traits p30: 完成 0.17s
+[147/231] 63% cell_traits p41: 完成 0.17s
+[148/231] 64% cell_traits p56: 完成 0.19s
+[149/231] 64% cell_traits p83: 完成 0.44s
+[150/231] 64% cell_traits p108: 完成 0.18s
+[151/231] 65% cell_traits p134: 完成 0.21s
+[152/231] 65% cell_traits p141: 完成 0.19s
+[153/231] 66% cell_traits p171: 完成 0.17s
+[154/231] 66% cell_traits p172: 完成 0.18s
+== glyph_analyzer 3 识字收尾（汇总）：11 页
+[155/231] 67% glyph_analyzer p5: 完成 0.42s
+[156/231] 67% glyph_analyzer p20: 完成 0.06s
+[157/231] 67% glyph_analyzer p30: 完成 0.04s
+[158/231] 68% glyph_analyzer p41: 完成 0.04s
+[159/231] 68% glyph_analyzer p56: 完成 0.32s
+[160/231] 69% glyph_analyzer p83: 完成 0.04s
+[161/231] 69% glyph_analyzer p108: 完成 0.05s
+[162/231] 70% glyph_analyzer p134: 完成 0.06s
+[163/231] 70% glyph_analyzer p141: 完成 0.05s
+[164/231] 70% glyph_analyzer p171: 完成 0.04s
+[165/231] 71% glyph_analyzer p172: 完成 0.31s
+== align_ref 4a 整理本对位：11 页
+[166/231] 71% align_ref p5: 完成 0.04s
+[167/231] 72% align_ref p20: 完成 0.01s
+[168/231] 72% align_ref p30: 完成 0.01s
+[169/231] 73% align_ref p41: 完成 0.01s
+[170/231] 73% align_ref p56: 完成 0.01s
+[171/231] 74% align_ref p83: 完成 0.01s
+[172/231] 74% align_ref p108: 完成 0.01s
+[173/231] 74% align_ref p134: 完成 0.01s
+[174/231] 75% align_ref p141: 完成 0.01s
+[175/231] 75% align_ref p171: 完成 0.01s
+[176/231] 76% align_ref p172: 完成 0.01s
+== context_decide 4b 上下文裁决：11 页
+[177/231] 76% context_decide p5: 完成 0.51s
+[178/231] 77% context_decide p20: 完成 0.03s
+[179/231] 77% context_decide p30: 完成 0.02s
+[180/231] 77% context_decide p41: 完成 0.02s
+[181/231] 78% context_decide p56: 完成 0.03s
+[182/231] 78% context_decide p83: 完成 0.02s
+[183/231] 79% context_decide p108: 完成 0.02s
+[184/231] 79% context_decide p134: 完成 0.04s
+[185/231] 80% context_decide p141: 完成 0.03s
+[186/231] 80% context_decide p171: 完成 0.02s
+[187/231] 80% context_decide p172: 完成 0.02s
+== cell_state 4c 格况（印章／遮挡／切坏／墨点）：11 页
+[188/231] 81% cell_state p5: 完成 0.12s
+[189/231] 81% cell_state p20: 完成 0.12s
+[190/231] 82% cell_state p30: 完成 0.12s
+[191/231] 82% cell_state p41: 完成 0.12s
+[192/231] 83% cell_state p56: 完成 0.13s
+[193/231] 83% cell_state p83: 完成 0.12s
+[194/231] 83% cell_state p108: 完成 0.12s
+[195/231] 84% cell_state p134: 完成 0.12s
+[196/231] 84% cell_state p141: 完成 0.13s
+[197/231] 85% cell_state p171: 完成 0.12s
+[198/231] 85% cell_state p172: 完成 0.12s
+== group_decision 4d 字组（入口归属／3b 看图判法／字框宽高比）：11 页
+[199/231] 86% group_decision p5: 完成 0.02s
+[200/231] 86% group_decision p20: 完成 0.02s
+[201/231] 87% group_decision p30: 完成 0.01s
+[202/231] 87% group_decision p41: 完成 0.01s
+[203/231] 87% group_decision p56: 完成 0.02s
+[204/231] 88% group_decision p83: 完成 0.01s
+[205/231] 88% group_decision p108: 完成 0.01s
+[206/231] 89% group_decision p134: 完成 0.02s
+[207/231] 89% group_decision p141: 完成 0.02s
+[208/231] 90% group_decision p171: 完成 0.01s
+[209/231] 90% group_decision p172: 完成 0.01s
+== char_decide 收尾 char_decide 定字（旧名 seed_admit）：11 页
+文意挂载：L2 小头 无；L3 在线 无；GUJI_ANTHROPIC_API_KEY 已设
+[210/231] 90% char_decide p5: 完成 40.91s
+seed_admit p20: 共识／一致度升档 same 退回 unsure 2 格（consensus_fallback／agree_as_unsure）
+[211/231] 91% char_decide p20: 完成 2.12s
+seed_admit p30: 共识／一致度升档 same 退回 unsure 2 格（consensus_fallback／agree_as_unsure）
+[212/231] 91% char_decide p30: 完成 1.42s
+[213/231] 92% char_decide p41: 完成 1.48s
+seed_admit p56: 共识／一致度升档 same 退回 unsure 2 格（consensus_fallback／agree_as_unsure）
+[214/231] 92% char_decide p56: 失败 PatchUnavailable: p56 字块 p0056c01s1 读不到: StaleRenderError: column_raw p0056c02 再生尺寸 71×1171 与产物 warped_size 78×1171 不符：column_warp 产物不是按现在的代码／册配置出的，先从 column_warp 起重跑第 56 页。
+[215/231] 93% char_decide p83: 失败 PatchUnavailable: p83 字块 p0083c01s4 读不到: StaleRenderError: column_raw p0083c07 再生尺寸 63×1173 与产物 warped_size 71×1173 不符：column_warp 产物不是按现在的代码／册配置出的，先从 column_warp 起重跑第 83 页。
+[216/231] 93% char_decide p108: 完成 1.45s
+[217/231] 93% char_decide p134: 完成 3.04s
+[218/231] 94% char_decide p141: 完成 1.33s
+[219/231] 94% char_decide p171: 完成 1.11s
+seed_admit p172: 共识／一致度升档 same 退回 unsure 1 格（consensus_fallback／agree_as_unsure）
+[220/231] 95% char_decide p172: 完成 1.09s
+== decide_gate 4 定字出口 gate（只检测，不判断）：11 页
+[221/231] 95% decide_gate p5: 完成 0.01s
+[222/231] 96% decide_gate p20: 完成 0.02s
+[223/231] 96% decide_gate p30: 完成 0.01s
+[224/231] 96% decide_gate p41: 完成 0.01s
+[225/231] 97% decide_gate p56: 跳过（闸未跑，上游缺失: ['char_decide']）
+[226/231] 97% decide_gate p83: 跳过（闸未跑，上游缺失: ['char_decide']）
+[227/231] 98% decide_gate p108: 完成 0.01s
+[228/231] 98% decide_gate p134: 完成 0.01s
+[229/231] 99% decide_gate p141: 完成 0.01s
+[230/231] 99% decide_gate p171: 完成 0.01s
+[231/231] 100% decide_gate p172: 完成 0.01s
+完成：border_detect ok 11 / 跳过 0 / 失败 0；border_detect_gate ok 11 / 跳过 0 / 失败 0；seal_detect ok 11 / 跳过 0 / 失败 0；column_warp ok 11 / 跳过 0 / 失败 0；column_band ok 11 / 跳过 0 / 失败 0；column_end ok 11 / 跳过 0 / 失败 0；column_geometry ok 11 / 跳过 0 / 失败 0；row_segment ok 11 / 跳过 0 / 失败 0；cell_shrink ok 11 / 跳过 0 / 失败 0；cut_gate ok 11 / 跳过 0 / 失败 0；glyph_match ok 11 / 跳过 0 / 失败 0；glyph_near ok 11 / 跳过 0 / 失败 0；rare_candidates ok 11 / 跳过 0 / 失败 0；cell_traits ok 11 / 跳过 0 / 失败 0；glyph_analyzer ok 11 / 跳过 0 / 失败 0；align_ref ok 11 / 跳过 0 / 失败 0；context_decide ok 11 / 跳过 0 / 失败 0；cell_state ok 11 / 跳过 0 / 失败 0；group_decision ok 11 / 跳过 0 / 失败 0；char_decide ok 9 / 跳过 0 / 失败 2；decide_gate ok 9 / 跳过 2 / 失败 0
+耗时记录：/tmp/perf/01/20261225T001545-8b8f2a.jsonl
+  ⚠ 2 页失败，没自动存包；见上面各步的「失败」行
+  ⓘ 产物目录 /tmp/prod45_0 不是工作区的 products（/home/user/988g6pbuo3-na-lan-ci-yu-yuan-ke-ben/products），按试跑处理：不自动存包、不回库、不入字格身份账（要入账手跑 guji uid advance；确是正式产物设 GUJI_SCRATCH_RUN=0）
+  ⓘ 本册产物还没存进产物包（上次存的是 cv0.12.32-c2-g3-g4cuts5-1225，之后又跑过）：正式结果跑完记得 guji products pack push 01 --change <改动名> [--main]
+  ⚠ char_decide：2/11 页失败（p56、p83）；首条错误：PatchUnavailable: p56 字块 p0056c01s1 读不到: StaleRenderError: column_raw p0056c02 再生尺寸 71×1171 与产物 warped_size 78×1171 不符：column_warp 产物不是按现在的代码／册配置出的，先从 column_warp 起重跑第 56 页。

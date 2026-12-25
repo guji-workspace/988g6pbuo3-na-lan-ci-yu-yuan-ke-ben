@@ -65,3 +65,12 @@ g4cuts8 包里 172 页的 row_segment／cell_shrink 是**旧切分**（第 6 列
 **4）清了没有。** **没清。** 共享缓存 172 页第 6 列仍是脏的（raw／banded／image 三张），我没动，留给 CV2 复现。全册独立缓存重切（/tmp/cacheF）跑完后，按协调者吩咐把共享缓存按干净的重建。
 
 **最短复现步骤（未验证，要写钉，建议在副本数据目录上做）：** ① 空缓存（GUJI_CACHE_DIR 指向空目录）从 row_segment 起跑 172 页，得干净缓存和切分 A；② 对 172:6 `seg pin --write` 一条改列内切线的钉，同一缓存从 row_segment 重跑；③ 撤钉（恢复 items.jsonl），同一缓存再从 row_segment `--force` 跑一次；④ 比 column_raw／column_banded／column_image 的 p0172c06 与①是否逐字节相同、切分是否回到 A。若④不同，就是「钉改了列图缓存、撤钉后缓存不随之失效」。我没有在本机验证过这一步。
+
+## 00:16–00:20Z 写脏缓存的来源（协调者让查；按 /tmp 里的日志和文件时间，12-25 07:50 LA 前后）
+**最可能就是 border_detect 整条重跑的副本试验，证据较硬：**
+- `/tmp/run44_bd.log`（00:08–00:14Z）：全册 176 页 `border_detect→border_detect_gate→seal_detect`，`--force`，产物目录 `/tmp/prod44`（不是工作区 products）。
+- `/tmp/run45_{0,1,2}.log`（00:15–00:20Z）：三路并行，按 bd0/1/2.txt 分页，共 32 页（run45_0：5,20,30,41,56,83,108,134,141,171,172；run45_1：9,21,29,45,58,93,110,138,145,173,176；run45_2：23,24,35,49,84,105,109,135,162,169），`--force`（GUJI_NO_REUSE=1），步骤从 border_detect 起到 char_decide，产物目录各自 `/tmp/prod45_N`（试跑，不入账），**缓存没设 GUJI_CACHE_DIR，即共享缓存**。**其中含 162、171、172。**
+- 共享缓存里 00:05–00:25Z 被改写过的列图：column_raw 135／162／171 页，column_banded 135／162／171／172 页，column_image 162 页；与逐文件比出的三处脏（162 全页 6 列 00:16、171:3 00:20、172:6 banded 00:20）时间吻合（135 页那几张与干净相同）。
+- 精确命令行我没留（日志只留页表和步骤）：形如 `python tools/align_gap_patch.py pipeline guji_default 01 --pages <bdN.txt 的页> --from border_detect --to char_decide --force --no-pack --jobs 1 --no-isolate-steps -w .`，`GUJI_PRODUCTS_DIR=/tmp/prod45_N`，**不确定**精确参数。
+- 注意：这次试验里 char_decide 因 StaleRenderError 在多页失败（p56、p83、p35、p49、p84、p109、p162…），正是前文「25 页包里 column_warp 与现代码不符」同一批问题。
+日志副本在 `脏缓存原件/00-15试验日志/`。

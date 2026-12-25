@@ -1,0 +1,267 @@
+  工作区 /home/user/988g6pbuo3-na-lan-ci-yu-yuan-ke-ben  册 01
+  --force：格级复用关闭（GUJI_NO_REUSE=1），每格重算
+按可选步骤开关跳过：glyph_ocr, glyph_candidate, glyph_vis（rare_candidates 无下游在读时自动跳过，点名 `guji step rare_candidates` 才跑）
+  页：--pages 23,24,35,49,84,105,109,135,162,169 → 10 页（全册 176 页）
+== border_detect 1b 版框界行：10 页
+[1/210] 0% border_detect p23: 完成 5.88s
+[2/210] 0% border_detect p24: 完成 3.85s
+[3/210] 1% border_detect p35: 完成 4.64s
+[4/210] 1% border_detect p49: 完成 5.01s
+[5/210] 2% border_detect p84: 完成 1.34s
+[6/210] 2% border_detect p105: 完成 1.34s
+[7/210] 3% border_detect p109: 完成 4.32s
+[8/210] 3% border_detect p135: 完成 3.06s
+[9/210] 4% border_detect p162: 完成 1.33s
+[10/210] 4% border_detect p169: 完成 4.63s
+== border_detect_gate 1 版面出口闸：10 页
+[11/210] 5% border_detect_gate p23: 完成 0.25s
+[12/210] 5% border_detect_gate p24: 完成 0.24s
+[13/210] 6% border_detect_gate p35: 完成 0.23s
+[14/210] 6% border_detect_gate p49: 完成 0.23s
+[15/210] 7% border_detect_gate p84: 完成 0.24s
+[16/210] 7% border_detect_gate p105: 完成 0.17s
+[17/210] 8% border_detect_gate p109: 完成 0.23s
+[18/210] 8% border_detect_gate p135: 完成 0.23s
+[19/210] 9% border_detect_gate p162: 完成 0.19s
+[20/210] 9% border_detect_gate p169: 完成 0.17s
+== seal_detect 1c 印章定位：10 页
+[21/210] 10% seal_detect p23: 完成 0.28s
+[22/210] 10% seal_detect p24: 完成 0.32s
+[23/210] 10% seal_detect p35: 完成 0.36s
+[24/210] 11% seal_detect p49: 完成 0.36s
+[25/210] 11% seal_detect p84: 完成 0.35s
+[26/210] 12% seal_detect p105: 完成 0.35s
+[27/210] 12% seal_detect p109: 完成 0.36s
+[28/210] 13% seal_detect p135: 完成 0.34s
+[29/210] 13% seal_detect p162: 完成 0.41s
+[30/210] 14% seal_detect p169: 完成 0.25s
+== column_warp 2a 单列拉直（射影 + 去噪）：10 页
+[31/210] 14% column_warp p23: 完成 0.22s
+[32/210] 15% column_warp p24: 完成 0.40s
+[33/210] 15% column_warp p35: 完成 0.40s
+[34/210] 16% column_warp p49: 完成 0.40s
+[35/210] 16% column_warp p84: 完成 0.40s
+[36/210] 17% column_warp p105: 完成 0.25s
+[37/210] 17% column_warp p109: 完成 0.39s
+[38/210] 18% column_warp p135: 完成 0.24s
+[39/210] 18% column_warp p162: 完成 0.25s
+[40/210] 19% column_warp p169: 完成 0.38s
+== column_band 2b 定字带左右边（竖直墨量投影、抹界行）：10 页
+[41/210] 19% column_band p23: 完成 0.06s
+[42/210] 20% column_band p24: 完成 0.06s
+[43/210] 20% column_band p35: 完成 0.06s
+[44/210] 20% column_band p49: 完成 0.06s
+[45/210] 21% column_band p84: 完成 0.06s
+[46/210] 21% column_band p105: 完成 0.06s
+[47/210] 22% column_band p109: 完成 0.06s
+[48/210] 22% column_band p135: 完成 0.06s
+[49/210] 23% column_band p162: 完成 0.06s
+[50/210] 23% column_band p169: 完成 0.06s
+== column_end 2c 列端字（上下端抹版框）：10 页
+[51/210] 24% column_end p23: 完成 0.06s
+[52/210] 24% column_end p24: 完成 0.07s
+[53/210] 25% column_end p35: 完成 0.07s
+[54/210] 25% column_end p49: 完成 0.07s
+[55/210] 26% column_end p84: 完成 0.07s
+[56/210] 26% column_end p105: 完成 0.07s
+[57/210] 27% column_end p109: 完成 0.07s
+[58/210] 27% column_end p135: 完成 0.07s
+[59/210] 28% column_end p162: 完成 0.07s
+[60/210] 28% column_end p169: 完成 0.06s
+== column_geometry 2 列几何（文字带、格线范围、页级字距）：10 页
+[61/210] 29% column_geometry p23: 完成 0.02s
+[62/210] 29% column_geometry p24: 完成 0.02s
+[63/210] 30% column_geometry p35: 完成 0.02s
+[64/210] 30% column_geometry p49: 完成 0.02s
+[65/210] 30% column_geometry p84: 完成 0.02s
+[66/210] 31% column_geometry p105: 完成 0.02s
+[67/210] 31% column_geometry p109: 完成 0.02s
+[68/210] 32% column_geometry p135: 完成 0.02s
+[69/210] 32% column_geometry p162: 完成 0.02s
+[70/210] 33% column_geometry p169: 完成 0.02s
+== row_segment 2d 字间切分：10 页
+⚠️ manual-cells p23c7：列图几何变了，钉子已换算到新列图（最大位移 90.9px），送人核
+[71/210] 33% row_segment p23: 完成 2.06s
+[72/210] 34% row_segment p24: 完成 3.13s
+⚠️ manual-cells p35c11：列图几何变了，钉子已换算到新列图（最大位移 18.8px），送人核
+[73/210] 34% row_segment p35: 完成 3.58s
+[74/210] 35% row_segment p49: 完成 1.57s
+⚠️ manual-cells p84c6：列图几何变了，钉子已换算到新列图（最大位移 11.4px），送人核
+⚠️ manual-cells p84c7：列图几何变了，钉子已换算到新列图（最大位移 12.6px），送人核
+[75/210] 35% row_segment p84: 完成 1.28s
+[76/210] 36% row_segment p105: 完成 2.33s
+⚠️ manual-cells p109c10：列图几何变了，钉子已换算到新列图（最大位移 43.8px），送人核
+[77/210] 36% row_segment p109: 完成 8.12s
+[78/210] 37% row_segment p135: 完成 4.56s
+⚠️ manual-cells p162c1：列图几何变了，钉子已换算到新列图（最大位移 56.7px），送人核
+⚠️ manual-cells p162c3：列图几何变了，钉子已换算到新列图（最大位移 44.9px），送人核
+⚠️ manual-cells p162c6：列图几何变了，钉子已换算到新列图（最大位移 51.2px），送人核
+[79/210] 37% row_segment p162: 失败 ManualPinOffWindow: row_segment 拒切：整列钉按列图几何换算到现行列窗后落在列图之外（列线改了、列号错位，钉子还是旧的那一列）：01:162:6（书:页:列）。先核对册配置 vline_overrides／列数有没有变；列号移位的钉子须按新列号重钉，不要照旧坐标套
+[80/210] 38% row_segment p169: 完成 1.25s
+== cell_shrink 2e 字框压缩：10 页
+[81/210] 38% cell_shrink p23: 完成 0.67s
+[82/210] 39% cell_shrink p24: 完成 0.70s
+[83/210] 39% cell_shrink p35: 完成 0.81s
+[84/210] 40% cell_shrink p49: 完成 0.66s
+[85/210] 40% cell_shrink p84: 完成 0.74s
+[86/210] 40% cell_shrink p105: 完成 0.95s
+[87/210] 41% cell_shrink p109: 完成 1.07s
+[88/210] 41% cell_shrink p135: 完成 0.67s
+[89/210] 42% cell_shrink p162: 阻塞（上游缺失: ['cells']）
+[90/210] 42% cell_shrink p169: 完成 0.61s
+== cut_gate 2 切字出口闸（列级质量＋格级判据）：10 页
+[91/210] 43% cut_gate p23: 完成 1.15s
+[92/210] 43% cut_gate p24: 完成 1.46s
+[93/210] 44% cut_gate p35: 完成 1.35s
+[94/210] 44% cut_gate p49: 完成 0.88s
+[95/210] 45% cut_gate p84: 完成 0.76s
+[96/210] 45% cut_gate p105: 完成 0.93s
+[97/210] 46% cut_gate p109: 完成 0.91s
+[98/210] 46% cut_gate p135: 完成 0.89s
+[99/210] 47% cut_gate p162: 跳过（闸未跑，上游缺失: ['cells']）
+[100/210] 47% cut_gate p169: 完成 1.19s
+== glyph_match 3a 字形库匹配：10 页
+[101/210] 48% glyph_match p23: 完成 10.32s
+[102/210] 48% glyph_match p24: 完成 10.66s
+[103/210] 49% glyph_match p35: 完成 9.29s
+[104/210] 49% glyph_match p49: 完成 6.79s
+[105/210] 50% glyph_match p84: 完成 5.91s
+[106/210] 50% glyph_match p105: 完成 6.55s
+[107/210] 50% glyph_match p109: 完成 7.38s
+[108/210] 51% glyph_match p135: 完成 6.96s
+[109/210] 51% glyph_match p162: 阻塞（上游缺失: ['char_index', 'char_patch']）
+[110/210] 52% glyph_match p169: 完成 5.81s
+== glyph_near 3b 形近字组分析：10 页
+[111/210] 52% glyph_near p23: 完成 4.95s
+[112/210] 53% glyph_near p24: 完成 2.27s
+[113/210] 53% glyph_near p35: 完成 0.64s
+[114/210] 54% glyph_near p49: 完成 1.29s
+[115/210] 54% glyph_near p84: 完成 0.70s
+[116/210] 55% glyph_near p105: 完成 0.70s
+[117/210] 55% glyph_near p109: 完成 0.58s
+[118/210] 56% glyph_near p135: 完成 0.43s
+[119/210] 56% glyph_near p162: 阻塞（上游缺失: ['glyph_match', 'char_index', 'char_patch']）
+[120/210] 57% glyph_near p169: 完成 0.26s
+== rare_candidates （旧）生僻字候选：10 页
+[121/210] 57% rare_candidates p23: 完成 2.09s
+[122/210] 58% rare_candidates p24: 完成 1.49s
+[123/210] 58% rare_candidates p35: 完成 1.52s
+[124/210] 59% rare_candidates p49: 完成 1.10s
+[125/210] 59% rare_candidates p84: 完成 0.99s
+[126/210] 60% rare_candidates p105: 完成 0.99s
+[127/210] 60% rare_candidates p109: 完成 1.42s
+[128/210] 60% rare_candidates p135: 完成 1.05s
+[129/210] 61% rare_candidates p162: 阻塞（上游缺失: ['char_index', 'char_patch']）
+[130/210] 61% rare_candidates p169: 完成 1.20s
+== cell_traits 3d 字块图其他特征：10 页
+[131/210] 62% cell_traits p23: 完成 0.20s
+[132/210] 62% cell_traits p24: 完成 0.21s
+[133/210] 63% cell_traits p35: 完成 0.21s
+[134/210] 63% cell_traits p49: 完成 0.19s
+[135/210] 64% cell_traits p84: 完成 0.18s
+[136/210] 64% cell_traits p105: 完成 0.18s
+[137/210] 65% cell_traits p109: 完成 0.19s
+[138/210] 65% cell_traits p135: 完成 0.18s
+[139/210] 66% cell_traits p162: 阻塞（上游缺失: ['char_index', 'char_patch']）
+[140/210] 66% cell_traits p169: 完成 0.18s
+== glyph_analyzer 3 识字收尾（汇总）：10 页
+[141/210] 67% glyph_analyzer p23: 完成 0.41s
+[142/210] 67% glyph_analyzer p24: 完成 0.06s
+[143/210] 68% glyph_analyzer p35: 完成 0.34s
+[144/210] 68% glyph_analyzer p49: 完成 0.05s
+[145/210] 69% glyph_analyzer p84: 完成 0.05s
+[146/210] 69% glyph_analyzer p105: 完成 0.05s
+[147/210] 70% glyph_analyzer p109: 完成 0.05s
+[148/210] 70% glyph_analyzer p135: 完成 0.05s
+[149/210] 70% glyph_analyzer p162: 阻塞（上游缺失: ['glyph_match']）
+[150/210] 71% glyph_analyzer p169: 完成 0.40s
+== align_ref 4a 整理本对位：10 页
+[151/210] 71% align_ref p23: 完成 0.04s
+[152/210] 72% align_ref p24: 完成 0.01s
+[153/210] 72% align_ref p35: 完成 0.01s
+[154/210] 73% align_ref p49: 完成 0.01s
+[155/210] 73% align_ref p84: 完成 0.01s
+[156/210] 74% align_ref p105: 完成 0.01s
+[157/210] 74% align_ref p109: 完成 0.01s
+[158/210] 75% align_ref p135: 完成 0.01s
+[159/210] 75% align_ref p162: 阻塞（上游缺失: ['glyph_match']）
+[160/210] 76% align_ref p169: 完成 0.01s
+== context_decide 4b 上下文裁决：10 页
+[161/210] 76% context_decide p23: 完成 0.54s
+[162/210] 77% context_decide p24: 完成 0.04s
+[163/210] 77% context_decide p35: 完成 0.03s
+[164/210] 78% context_decide p49: 完成 0.03s
+[165/210] 78% context_decide p84: 完成 0.02s
+[166/210] 79% context_decide p105: 完成 0.03s
+[167/210] 79% context_decide p109: 完成 0.02s
+[168/210] 80% context_decide p135: 完成 0.02s
+[169/210] 80% context_decide p162: 阻塞（上游缺失: ['glyph_match']）
+[170/210] 80% context_decide p169: 完成 0.02s
+== cell_state 4c 格况（印章／遮挡／切坏／墨点）：10 页
+[171/210] 81% cell_state p23: 完成 0.12s
+[172/210] 81% cell_state p24: 完成 0.12s
+[173/210] 82% cell_state p35: 完成 0.12s
+[174/210] 82% cell_state p49: 完成 0.12s
+[175/210] 83% cell_state p84: 完成 0.12s
+[176/210] 83% cell_state p105: 完成 0.12s
+[177/210] 84% cell_state p109: 完成 0.12s
+[178/210] 84% cell_state p135: 完成 0.12s
+[179/210] 85% cell_state p162: 阻塞（上游缺失: ['glyph_match', 'align_ref', 'char_index']）
+[180/210] 85% cell_state p169: 完成 0.12s
+== group_decision 4d 字组（入口归属／3b 看图判法／字框宽高比）：10 页
+[181/210] 86% group_decision p23: 完成 0.02s
+[182/210] 86% group_decision p24: 完成 0.02s
+[183/210] 87% group_decision p35: 完成 0.02s
+[184/210] 87% group_decision p49: 完成 0.02s
+[185/210] 88% group_decision p84: 完成 0.01s
+[186/210] 88% group_decision p105: 完成 0.02s
+[187/210] 89% group_decision p109: 完成 0.02s
+[188/210] 89% group_decision p135: 完成 0.01s
+[189/210] 90% group_decision p162: 阻塞（上游缺失: ['glyph_match', 'align_ref', 'char_index']）
+[190/210] 90% group_decision p169: 完成 0.01s
+⚠️ char_decide：rare_ref_5b/symbol_review_5b 开着，但 rare_candidates 缺 1/10 页（p162）——这些页 rare_ref_5b/symbol_review_5b 通道未生效。先跑 `--from rare_candidates --to rare_candidates`，本步随后会判过期重算
+⚠️ char_decide：group_flow_near_from_3b/group_flow_solver_from_3b 开着，但 glyph_near 缺 1/10 页（p162）——这些页 group_flow_near_from_3b/group_flow_solver_from_3b 通道未生效。先跑 `--from glyph_near --to glyph_near`，本步随后会判过期重算
+== char_decide 收尾 char_decide 定字（旧名 seed_admit）：10 页
+文意挂载：L2 小头 无；L3 在线 无；GUJI_ANTHROPIC_API_KEY 已设
+[191/210] 90% char_decide p23: 完成 24.94s
+[192/210] 91% char_decide p24: 完成 2.00s
+seed_admit p35: 共识／一致度升档 same 退回 unsure 1 格（consensus_fallback／agree_as_unsure）
+[193/210] 91% char_decide p35: 失败 PatchUnavailable: p35 字块 p0035c11s1 读不到: StaleRenderError: column_raw p0035c11 再生尺寸 71×1162 与产物 warped_size 75×1162 不符：column_warp 产物不是按现在的代码／册配置出的，先从 column_warp 起重跑第 35 页。
+seed_admit p49: 共识／一致度升档 same 退回 unsure 1 格（consensus_fallback／agree_as_unsure）
+[194/210] 92% char_decide p49: 失败 PatchUnavailable: p49 字块 p0049c01s1 读不到: StaleRenderError: column_raw p0049c09 再生尺寸 75×1158 与产物 warped_size 82×1158 不符：column_warp 产物不是按现在的代码／册配置出的，先从 column_warp 起重跑第 49 页。
+[195/210] 92% char_decide p84: 失败 PatchUnavailable: p84 字块 p0084c07s5a 读不到: StaleRenderError: column_raw p0084c07 再生尺寸 76×1177 与产物 warped_size 79×1177 不符：column_warp 产物不是按现在的代码／册配置出的，先从 column_warp 起重跑第 84 页。
+seed_admit p105: 共识／一致度升档 same 退回 unsure 3 格（consensus_fallback／agree_as_unsure）
+[196/210] 93% char_decide p105: 完成 1.62s
+seed_admit p109: 共识／一致度升档 same 退回 unsure 1 格（consensus_fallback／agree_as_unsure）
+[197/210] 93% char_decide p109: 失败 PatchUnavailable: p109 字块 p0109c01s1 读不到: StaleRenderError: column_raw p0109c07 再生尺寸 72×1167 与产物 warped_size 77×1167 不符：column_warp 产物不是按现在的代码／册配置出的，先从 column_warp 起重跑第 109 页。
+[198/210] 94% char_decide p135: 完成 1.15s
+[199/210] 94% char_decide p162: 阻塞（上游缺失: ['glyph_match', 'context_decision', 'align_ref', 'char_index', 'cell_state', 'group_decision']）
+[200/210] 95% char_decide p169: 完成 1.53s
+== decide_gate 4 定字出口 gate（只检测，不判断）：10 页
+[201/210] 95% decide_gate p23: 完成 0.02s
+[202/210] 96% decide_gate p24: 完成 0.02s
+[203/210] 96% decide_gate p35: 跳过（闸未跑，上游缺失: ['char_decide']）
+[204/210] 97% decide_gate p49: 跳过（闸未跑，上游缺失: ['char_decide']）
+[205/210] 97% decide_gate p84: 跳过（闸未跑，上游缺失: ['char_decide']）
+[206/210] 98% decide_gate p105: 完成 0.01s
+[207/210] 98% decide_gate p109: 跳过（闸未跑，上游缺失: ['char_decide']）
+[208/210] 99% decide_gate p135: 完成 0.01s
+[209/210] 99% decide_gate p162: 跳过（闸未跑，上游缺失: ['char_decide']）
+[210/210] 100% decide_gate p169: 完成 0.01s
+完成：border_detect ok 10 / 跳过 0 / 失败 0；border_detect_gate ok 10 / 跳过 0 / 失败 0；seal_detect ok 10 / 跳过 0 / 失败 0；column_warp ok 10 / 跳过 0 / 失败 0；column_band ok 10 / 跳过 0 / 失败 0；column_end ok 10 / 跳过 0 / 失败 0；column_geometry ok 10 / 跳过 0 / 失败 0；row_segment ok 9 / 跳过 0 / 失败 1；cell_shrink ok 9 / 跳过 0 / 失败 1；cut_gate ok 9 / 跳过 1 / 失败 0；glyph_match ok 9 / 跳过 0 / 失败 1；glyph_near ok 9 / 跳过 0 / 失败 1；rare_candidates ok 9 / 跳过 0 / 失败 1；cell_traits ok 9 / 跳过 0 / 失败 1；glyph_analyzer ok 9 / 跳过 0 / 失败 1；align_ref ok 9 / 跳过 0 / 失败 1；context_decide ok 9 / 跳过 0 / 失败 1；cell_state ok 9 / 跳过 0 / 失败 1；group_decision ok 9 / 跳过 0 / 失败 1；char_decide ok 5 / 跳过 0 / 失败 5；decide_gate ok 5 / 跳过 5 / 失败 0
+耗时记录：/tmp/perf/01/20261225T001545-69fee3.jsonl
+  ⚠ 16 页失败，没自动存包；见上面各步的「失败」行
+  ⓘ 产物目录 /tmp/prod45_2 不是工作区的 products（/home/user/988g6pbuo3-na-lan-ci-yu-yuan-ke-ben/products），按试跑处理：不自动存包、不回库、不入字格身份账（要入账手跑 guji uid advance；确是正式产物设 GUJI_SCRATCH_RUN=0）
+  ⓘ 本册产物还没存进产物包（上次存的是 cv0.12.32-c2-g3-g4cuts5-1225，之后又跑过）：正式结果跑完记得 guji products pack push 01 --change <改动名> [--main]
+  ⚠ row_segment：1/10 页失败（p162）；首条错误：ManualPinOffWindow: row_segment 拒切：整列钉按列图几何换算到现行列窗后落在列图之外（列线改了、列号错位，钉子还是旧的那一列）：01:162:6（书:页:列）。先核对册配置 vline_overrides／列数有没有变；列号移位的钉子须按新列号重钉，不要照旧坐标套
+  ⚠ cell_shrink：1/10 页失败（p162）；首条错误：上游缺失: ['cells']
+  ⚠ glyph_match：1/10 页失败（p162）；首条错误：上游缺失: ['char_index', 'char_patch']
+  ⚠ glyph_near：1/10 页失败（p162）；首条错误：上游缺失: ['glyph_match', 'char_index', 'char_patch']
+  ⚠ rare_candidates：1/10 页失败（p162）；首条错误：上游缺失: ['char_index', 'char_patch']
+  ⚠ cell_traits：1/10 页失败（p162）；首条错误：上游缺失: ['char_index', 'char_patch']
+  ⚠ glyph_analyzer：1/10 页失败（p162）；首条错误：上游缺失: ['glyph_match']
+  ⚠ align_ref：1/10 页失败（p162）；首条错误：上游缺失: ['glyph_match']
+  ⚠ context_decide：1/10 页失败（p162）；首条错误：上游缺失: ['glyph_match']
+  ⚠ cell_state：1/10 页失败（p162）；首条错误：上游缺失: ['glyph_match', 'align_ref', 'char_index']
+  ⚠ group_decision：1/10 页失败（p162）；首条错误：上游缺失: ['glyph_match', 'align_ref', 'char_index']
+  ⚠ char_decide：5/10 页失败（p35、p49、p84、p109、p162）；首条错误：PatchUnavailable: p35 字块 p0035c11s1 读不到: StaleRenderError: column_raw p0035c11 再生尺寸 71×1162 与产物 warped_size 75×1162 不符：column_warp 产物不是按现在的代码／册配置出的，先从 column_warp 起重跑第 35 页。
