@@ -22,7 +22,6 @@ cell	字	通道	provenance	cov	ctx_margin	疑问
 01:137:1:6	巳	split_ref	match	0.9904	0.0001	
 01:138:5:13	已	split_ref	match	0.9832	0.0018	
 01:138:9:12b	遂	context	context	0.9593	0.7165	
-01:140:11:22	閒	context	context	0.9923	0.9343	
 01:144:10:8	千	group_flow	match	0.9836	0.0003	
 01:14:8:15	宣	ref_lib	match	0.9464	0.013	
 01:154:10:21	閒	context	context	0.9873	0.9087	
