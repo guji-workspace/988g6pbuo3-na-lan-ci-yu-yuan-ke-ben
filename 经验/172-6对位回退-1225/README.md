@@ -1,18 +1,22 @@
-# 172:6 对位回退（cv v0.12.32 → v0.12.36 试跑，12-25）
+# 172:6 对位「回退」——更正：不是 cv 版本回退，是试跑输入不对（12-25）
 
-**现象**：同一份切分（172 页第 6 列，框逐格同），换 cv 后 char_decide 变了：
-- v0.12.32（g4cuts8 包，中心库 `cv0.12.32-c2-g3-g4cuts8-1225`）：4 天、6 莫 match_ref 放行，对图正确（图上格 3 憤、4 天、5 涯、6 莫、7 浪、8 愁…）。
-- v0.12.36 试跑：3 天（p_ref）、7 愁（context）放行，都在错格；4、6 不再放行。
+**结论先说**：v0.12.36 没有回退。我之前报的「172:6 回退」是试跑的输入和包里的不一致造成的，**用 v0.12.32 自己重算也会得到同样的错读**（见下，`cv0.12.32-旧切分重算glyph_match/`）。CV0 那条「先不落」的限制不该因此挂着。
 
-**对比图**：`对比图.png`（左 v0.12.32，右 v0.12.36；格号标在框右，字后带「?」＝未放行）。
+## 原因
+g4cuts8 包里 172 页的 row_segment／cell_shrink 是**旧切分**（第 6 列前几格 y：34–62、76–89、94–150、156–201…，首字「已」被劈成两格，格 3＝憤、格 4＝天）。而工作区共享的字图缓存 `cache/01/char_patch/` 里 172 页的字图是**另一次跑出来的新切分**的（格 1＝已、格 2＝慣、格 3＝天、格 4＝涯…；用 v0.12.32 现在从 row_segment 重切就是这个结果，`cv0.12.32-新切分重跑/`）。glyph_match 按格号去缓存取字图，于是旧格号 4 拿到的是「涯」的图（读成「薩」），格 3 拿到「天」，对位自然错开一格。包本身自洽（它的 glyph_match 当年读的是配套字图），所以 CV4 用包重算零差异；我的试跑是在本机缓存上从 glyph_match 起重算，读到了不配套的字图。
+- 证据：prod48（g4cuts8 内容）只从 glyph_match 起、用 **v0.12.32** 重算 172 页：`3:天 4:薩? 5:草? 6:言? 7:愁`，与 v0.12.36 试跑逐格相同（`cv0.12.32-旧切分重算glyph_match/char_decide.json`）。
+- 试跑的 cv 检出：v0.12.36，`git rev-parse HEAD` ＝ b83fb4f4433c47eab2e416dd51a96168243d8fb9。
+- 试跑 172 页 glyph_match 的 db_fingerprint ＝ glyph-3616e239532664ff，与包里一致（库没问题）。
+- 试跑做了什么：v0.12.35 从 align_ref 起、再 v0.12.36 从 glyph_match 起；**172 页没有重算 row_segment／cell_shrink**（框和包逐格相同）；强制从 column_warp 重跑的 15 页里没有 172。我后来在另一个产物目录里试过 172:6 切线钉（已撤，钉子账没留），那次跑把缓存里 172 页的字图又覆盖了一遍；试跑结果在那之前，不受影响，但缓存里 172 页字图现在是我后来重切后的（已按下面第 2 条重切回正常）。
 
-**目录**：
-- `cv0.12.32-g4cuts8/`、`cv0.12.36-试跑/`：这一页的 align_ref、context_decide、char_decide、cell_state、cell_shrink 产物（文件名去掉了页号 p0172）。切分（cell_shrink）两版框逐格相同。
-- `配置/`：当时的册 yaml（books-01.yaml）、page_switches.jsonl、corpus 钉子账（corpus-pins-01.json；`legacy_token` 只是旧钉标记，不是凭据）。
+## 现状与建议
+1. 172 页新切分（`cv0.12.32-新切分重跑/`）：第 6 列 1 已？2 慣 3 天 4 涯 5 莫 6 浪 7 愁 8 寒 9 雲，除首字待审外全放行且对图；其余列同包。包里的旧切分是过期的，正式包重切 172 页即可（格号 1–8 左右会整体前移一格，要按框重挂人裁）。
+2. 提醒：包里的「cell_shrink／字图」可能和工作区缓存不配套；换机或换缓存目录重算时，要先让 cell_shrink 重新出字图（`--from cell_shrink`）。本册全册 v0.12.36 试跑只有 172:6 一处读出差异，说明其他页是配套的。
 
-**复现**（书仓根目录、册 01、数据目录 `/root/.guji-data/main/988g6pbuo3/`，要先 `guji decision pull 988g6pbuo3 -w .` 刷人裁缓存）：
-- 环境：`GUJI_ACTOR=<你>`、`GUJI_WORKSPACE=$PWD`、`GUJI_GLYPH_DB=$PWD/output/glyph.db`、`GUJI_DEBRIS_ORIG=1`、`GUJI_AUTO_BACKFILL=0`、`PYTHONPATH=<manager 0.8.153>:<cv 检出>:/tmp/skl_site`（sklearn 1.9.1 解到 /tmp/skl_site）、`OMP_NUM_THREADS=1`；v0.12.36 试跑额外 `GUJI_CORPUS_DRIFT=warn`（本机没有底库 b49，册仍钉 b48，警告只剩 `repo:config/near_groups/wenyi.json`）；**不要设 `GUJI_FEEDBACK_DIR`**。
-- 产物目录：拿 g4cuts8 包当底（`guji products pack list 01` 找标签 `cv0.12.32-c2-g3-g4cuts8-1225`，再 `guji products pack fetch 01 …  --to /tmp/prodX`，具体参数以 `guji products -h` 为准，我没在这里重新试过）；`GUJI_PRODUCTS_DIR=/tmp/prodX`，`products/01` 软链指向它。
-- 只重跑 char_decide 一带：`python tools/align_gap_patch.py pipeline guji_default 01 --pages 172 --from align_ref --to char_decide --no-pack --jobs 1 --no-isolate-steps -w .`（cv 检出换成 v0.12.36 即得试跑结果；172 页不在 edge_expand 页表里，不会 StaleRender）。全册当时的差异只有这一列：全册放行 28349＝28349，框全同。
-- 本册没有 AI 级判字；这列 g4cuts8 里的放行通道：4 天、6 莫 match_ref。
-- 我试过只改切线（把前三格界线按墨隙调正）想绕开，对位更乱，已撤销，没有留在任何钉子里。
+## 目录
+- `cv0.12.32-g4cuts8/`：包里的 172 页产物（旧切分，配套字图）。
+- `cv0.12.36-试跑/`：试跑产物（含 glyph_match）。
+- `cv0.12.32-旧切分重算glyph_match/`：g4cuts8 内容＋v0.12.32 从 glyph_match 起重算（复现错读，说明与版本无关）。
+- `cv0.12.32-新切分重跑/`：v0.12.32 从 row_segment 起重切＋重算 172 页（读对）。
+- `配置/`：册 yaml、page_switches、corpus 钉子账；`对比图.png`：左 g4cuts8，右 v0.12.36 试跑（旧）。
+- 复现环境：`GUJI_DEBRIS_ORIG=1`、`GUJI_CORPUS_DRIFT=warn`（本机无 b49，册仍钉 b48）、不设 `GUJI_FEEDBACK_DIR`；`python tools/align_gap_patch.py pipeline guji_default 01 --pages 172 --from glyph_match --force --to char_decide --no-pack --jobs 1 --no-isolate-steps -w .`。
