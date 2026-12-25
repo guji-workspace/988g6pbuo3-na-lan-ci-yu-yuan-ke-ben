@@ -1,0 +1,4 @@
+products/01 软链：
+lrwxrwxrwx  1 root root   14 Dec 25 00:27 01 -> /tmp/prod47/01
+
+试跑（v0.12.36）当时：GUJI_PRODUCTS_DIR=/tmp/pc0|1|2（各自一份 g4cuts8 复制），未设 GUJI_CACHE_DIR（用工作区 cache/），products/01 软链 → /tmp/prod47/01；因 GUJI_PRODUCTS_DIR 不是工作区 products，按「试跑」处理：不记页戳、不入产物账。

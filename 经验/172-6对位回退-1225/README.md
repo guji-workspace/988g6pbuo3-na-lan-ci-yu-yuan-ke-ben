@@ -20,3 +20,18 @@ g4cuts8 包里 172 页的 row_segment／cell_shrink 是**旧切分**（第 6 列
 - `cv0.12.32-新切分重跑/`：v0.12.32 从 row_segment 起重切＋重算 172 页（读对）。
 - `配置/`：册 yaml、page_switches、corpus 钉子账；`对比图.png`：左 g4cuts8，右 v0.12.36 试跑（旧）。
 - 复现环境：`GUJI_DEBRIS_ORIG=1`、`GUJI_CORPUS_DRIFT=warn`（本机无 b49，册仍钉 b48）、不设 `GUJI_FEEDBACK_DIR`；`python tools/align_gap_patch.py pipeline guji_default 01 --pages 172 --from glyph_match --force --to char_decide --no-pack --jobs 1 --no-isolate-steps -w .`。
+
+## 现场取证（12-25 07:10 LA 前后，CV4 要求；先说清哪些是现状、哪些是复现）
+
+**重要局限：出错那一刻的现场已经没了。** 错读发生在 06:19–06:31 的试跑（cv v0.12.36）和我随后的 172:6 实验钉期间；07:03–07:04 我又用新一轮 row_segment 把共享缓存 `cache/01/char_patch` 里 172 页字图重写过一次，页戳也随之变了。以下文件都在 `现场取证/`：
+
+| 文件 | 性质 | 内容 |
+|---|---|---|
+| `现状_stamps_p0172.json` | 现状（07:04 后） | 共享缓存页戳 p0172 = `4cee1cd7…(= g4cuts8 包 cell_shrink/p0172.json 的 sha256)+b4f98e1bba9e5f3c`，与包里 manifest 最后一行 `images.char_patch` 相符 |
+| `现状_g4cuts8包_cell_shrink_manifest_p0172最后一行.json` | 现状 | p0172 在 manifest 里共 6 行（第 172/354/530/709/885/1025 行），最后一行 sha256 `4cee1cd7…`，images `{char_patch: b4f98e1bba9e5f3c}` |
+| `现状_文件时间.txt` | 现状 | `_stamps.json` 与 172 页几张字图（p0172c01s1、c06s1、c06s4）的修改时间都是 07:04:36–38，即现缓存是 07:04 重写后的 |
+| `cache-verify-172-full-现状.txt` | 现状 | `guji cache verify --book 01 --pages 172 --full`（GUJI_PRODUCTS_DIR=/tmp/prod48）：7 列抽查全部对得上，bad_columns 0。不带 `--full` 时是「页戳信任」，直接不抽查 |
+| `试跑环境.txt` | 当时环境（凭记录） | 试跑未设 GUJI_CACHE_DIR（用工作区 `cache/`）；GUJI_PRODUCTS_DIR 指向各自的复制产物（/tmp/pc0..2），工作区 `products/01` 软链当时与现在都指向 /tmp/prod47/01（并非试跑所用目录，也不是 prod48） |
+| `复现_cache-verify-旧包配新字图.txt` | 复现尝试（**不成立，勿当结论**） | 我在 /tmp/prodR（=prod48 旧包）+ /tmp/cacheR（放 cacheF 里新切出的 172 页字图）上跑 verify，仍报「页戳信任 1 页」、无坏列。但这份复现的页戳是我从 cacheF 复制的，它写的是旧包的 sha，等于人为让页戳对上，所以只能说明「页戳对得上就不抽查」，没复现出当时页戳与字图不配的状态 |
+
+**我的判断（未证实）：** 当时共享缓存里 172 页字图是较新的切分写的，而试跑读的是旧包的 cell_shrink。页戳按「cell_shrink 的 sha＋字图哈希」记，若字图被另一次运行重写却没连带改页戳（或页戳被直接信任、不抽查），读字图时就拦不住。我没有证据说明当时页戳具体是什么值；若 CV4 想真复现，需要：旧包 + 缓存里放另一种切分写的字图 + 保留原页戳，再跑 glyph_match。全册强制重切（独立缓存 /tmp/cacheF）完成后，我会再用 172 页的新旧两版各做一次，把前后页戳一并存进这里。

@@ -1,0 +1,17 @@
+  工作区 /home/user/988g6pbuo3-na-lan-ci-yu-yuan-ke-ben  册 01
+{
+ "book": "01",
+ "pages_checked": 1,
+ "columns_checked": 0,
+ "pages_trusted_by_stamp": {
+  "char_patch": 1,
+  "column_image": 0
+ },
+ "stale_column_image_columns": 0,
+ "columns_without_cache": 0,
+ "bad_columns": 0,
+ "bad_pages": [],
+ "detail": {}
+}
+
+✓ 抽查的列缓存都与现行产物对得上。
