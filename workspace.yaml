@@ -5,3 +5,4 @@ id: 988g6pbuo3
 glyph_lib:
   borrow:
     - {from: siku-zongmu, scope: human+auto}   # 殿本 四库总目（工作区名 siku-zongmu；不是书 id 96mid1ogzk）。12-18 dev 4 页放行 77.5%
+storage: git   # 书仓为真源（12-31）；去掉这行回 D1 模式

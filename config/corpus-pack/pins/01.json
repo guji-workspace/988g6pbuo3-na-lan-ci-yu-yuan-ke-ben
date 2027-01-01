@@ -1,0 +1,29 @@
+{
+ "rows": [
+  {
+   "n": 1,
+   "global": 42,
+   "book": 1,
+   "vol": null,
+   "date": "2026-12-24",
+   "note": "迁移：原 corpus: 1",
+   "legacy_token": true
+  },
+  {
+   "n": 2,
+   "global": 46,
+   "book": 1,
+   "vol": null,
+   "date": "2026-12-24",
+   "note": ""
+  },
+  {
+   "n": 3,
+   "global": 48,
+   "book": 1,
+   "vol": null,
+   "date": "2026-12-24",
+   "note": ""
+  }
+ ]
+}

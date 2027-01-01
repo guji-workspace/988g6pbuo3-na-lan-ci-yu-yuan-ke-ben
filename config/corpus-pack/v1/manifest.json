@@ -1,0 +1,19 @@
+{
+ "corpus_version": 1,
+ "created": "2026-12-18",
+ "built_with": {
+  "cv_version": "0.11.29",
+  "cv_commit": "e225b0ba"
+ },
+ "note": "",
+ "base": 42,
+ "items": [
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/shidian_nalan_page.txt",
+   "size": 109906,
+   "sha256": "e60c97f86596b21524137535c4cc2a7a66c587777d907732e3808af99040bd27"
+  }
+ ]
+}
